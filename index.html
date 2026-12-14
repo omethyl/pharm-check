@@ -1,0 +1,2691 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>내 몸에 딱 맞는 영양제·일반의약품 찾기 | 성분 중복 방지 자가진단</title>
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=it6mdWjfb1inClQ4C_51-h9OYAIFL3V9X3ZJXwO1he0V86kQkV8InefZQ60-oU-7LY9WuWJNWaa2UTxtQnzSxE8nDJhZC6Ts9ewKhL1XH1SgUo0WZsYs944VC8pVpJGaXPBsOrO8Tqsa_MZQhmUgieqFEePvHB4JVSWVBWeP8I2bDZ4cuENHRsDe_ZbORHs0JGI8L7CM30TMfA5Wcklc5nMHiqqh_BKPk_Nl7B3exzouLGsXrwf_3gP6y69GwVwFd0xbvwBxvkNIN3H2paOe_TiZI4IPRF6EuD2AUZ4I1Y8jv-uSZ2aShRcglXQ_V5rv" charset="UTF-8"></script><style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-300: #cbd5e1;
+      --slate-400: #94a3b8;
+      --slate-500: #64748b;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --slate-800: #1e293b;
+      --slate-900: #0f172a;
+      --emerald-50: #ecfdf5;
+      --emerald-100: #d1fae5;
+      --emerald-200: #a7f3d0;
+      --emerald-300: #6ee7b7;
+      --emerald-400: #34d399;
+      --emerald-500: #10b981;
+      --emerald-600: #059669;
+      --emerald-700: #047857;
+      --emerald-800: #065f46;
+      --sky-50: #f0f9ff;
+      --sky-100: #e0f2fe;
+      --sky-200: #bae6fd;
+      --sky-500: #0ea5e9;
+      --sky-600: #0284c7;
+      --sky-700: #0369a1;
+      --sky-800: #075985;
+      --sky-900: #0c4a6e;
+      --amber-50: #fffbeb;
+      --amber-100: #fef3c7;
+      --amber-200: #fde68a;
+      --amber-700: #b45309;
+      --amber-800: #92400e;
+      --amber-900: #78350f;
+      --rose-50: #fff1f2;
+      --rose-100: #ffe4e6;
+      --rose-200: #fecdd3;
+      --rose-300: #fda4af;
+      --rose-600: #e11d48;
+      --rose-700: #be123c;
+      --rose-900: #881337;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", "Noto Sans KR", sans-serif;
+      background-color: var(--slate-50);
+      color: var(--slate-900);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.5;
+      -webkit-tap-highlight-color: transparent;
+      word-break: keep-all;
+    }
+
+    button, input {
+      font-family: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      background: none;
+      border: none;
+      color: inherit;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .fade-in {
+      animation: fadeIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .spinner {
+      width: 16px;
+      height: 16px;
+      border: 2px solid var(--sky-600);
+      border-top-color: transparent;
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+      flex-shrink: 0;
+    }
+
+    /* Header */
+    .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.85);
+    }
+
+    .header-inner {
+      max-width: 768px;
+      margin: 0 auto;
+      padding: 0 16px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .brand-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-align: left;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--emerald-600);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+      flex-shrink: 0;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--slate-900);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-tag {
+      display: none;
+      margin-left: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--emerald-50);
+      color: var(--emerald-700);
+      border: 1px solid var(--emerald-200);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .step-indicator {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--slate-500);
+    }
+
+    .step-indicator span {
+      color: var(--emerald-600);
+    }
+
+    .credit-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--slate-100);
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--slate-600);
+    }
+
+    .credit-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--emerald-500);
+      flex-shrink: 0;
+    }
+
+    .credit-pill strong {
+      color: var(--slate-800);
+      font-weight: 700;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background: var(--slate-100);
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--emerald-600);
+      transition: width 0.25s ease-out;
+    }
+
+    /* Main Container */
+    .main-container {
+      flex: 1;
+      max-width: 768px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 24px 16px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 24px;
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      padding: 24px;
+    }
+
+    .intro-card {
+      text-align: center;
+      padding: 28px 20px;
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .pill-emerald {
+      background: var(--emerald-50);
+      color: var(--emerald-700);
+      border: 1px solid var(--emerald-200);
+    }
+
+    .pill-sky {
+      background: var(--sky-50);
+      color: var(--sky-700);
+      border: 1px solid var(--sky-200);
+    }
+
+    .hero-title {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--slate-900);
+      letter-spacing: -0.025em;
+      line-height: 1.32;
+      margin: 18px 0 12px;
+    }
+
+    .hero-title .accent {
+      color: var(--emerald-600);
+    }
+
+    .hero-desc {
+      font-size: 14px;
+      color: var(--slate-600);
+      max-width: 560px;
+      margin: 0 auto 28px;
+      line-height: 1.65;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      text-align: left;
+      margin-bottom: 28px;
+    }
+
+    .feature-box {
+      padding: 16px;
+      border-radius: 16px;
+      background: var(--slate-50);
+      border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+
+    .feature-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+
+    .num-emerald { background: var(--emerald-100); color: var(--emerald-700); }
+    .num-sky { background: var(--sky-100); color: var(--sky-700); }
+    .num-amber { background: var(--amber-100); color: var(--amber-700); }
+
+    .feature-box h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--slate-900);
+      margin-bottom: 4px;
+    }
+
+    .feature-box p {
+      font-size: 12px;
+      color: var(--slate-500);
+      line-height: 1.55;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 28px;
+      border-radius: 16px;
+      background: var(--emerald-600);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 15px;
+      box-shadow: 0 4px 12px rgba(5, 150, 105, 0.22);
+      transition: background 0.15s, transform 0.1s;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--emerald-700);
+    }
+
+    .btn-primary:active:not(:disabled) {
+      transform: scale(0.99);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    .btn-full-mobile {
+      width: 100%;
+    }
+
+    .sub-caption {
+      margin-top: 14px;
+      font-size: 11px;
+      color: var(--slate-400);
+    }
+
+    /* Step Headings */
+    .step-eyebrow {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--emerald-600);
+      text-transform: uppercase;
+    }
+
+    .step-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--slate-900);
+      margin-top: 4px;
+      line-height: 1.35;
+    }
+
+    .step-subtitle {
+      font-size: 13.5px;
+      color: var(--slate-500);
+      margin-top: 4px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--slate-800);
+      margin-bottom: 10px;
+    }
+
+    /* Gender & Age Options */
+    .gender-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .option-card {
+      padding: 14px;
+      border-radius: 16px;
+      border: 2px solid var(--slate-200);
+      background: #ffffff;
+      text-align: left;
+      transition: all 0.15s ease;
+    }
+
+    .option-card:hover {
+      border-color: var(--emerald-400);
+    }
+
+    .option-card.selected {
+      border-color: var(--emerald-600);
+      background: rgba(236, 253, 245, 0.7);
+    }
+
+    .gender-flex {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .gender-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--slate-100);
+      color: var(--slate-700);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .gender-name {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--slate-900);
+    }
+
+    .gender-sub {
+      font-size: 11.5px;
+      color: var(--slate-500);
+    }
+
+    .female-alert-box {
+      margin-bottom: 24px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: rgba(255, 241, 242, 0.8);
+      border: 1px solid var(--rose-200);
+    }
+
+    .checkbox-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .checkbox-label input {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--rose-600);
+      flex-shrink: 0;
+    }
+
+    .age-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .age-btn {
+      padding: 14px 10px;
+      border-radius: 14px;
+      border: 2px solid var(--slate-200);
+      background: #ffffff;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--slate-700);
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .age-btn:hover {
+      border-color: var(--emerald-400);
+    }
+
+    .age-btn.selected {
+      border-color: var(--emerald-600);
+      background: rgba(236, 253, 245, 0.75);
+      color: var(--emerald-800);
+    }
+
+    /* Concerns Grid */
+    .step2-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .counter-pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--slate-100);
+      color: var(--slate-700);
+    }
+
+    .concerns-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .concern-card {
+      padding: 14px 16px;
+      border-radius: 16px;
+      border: 2px solid var(--slate-200);
+      background: #ffffff;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: all 0.15s ease;
+    }
+
+    .concern-card:hover {
+      border-color: var(--emerald-300);
+    }
+
+    .concern-card.selected {
+      border-color: var(--emerald-600);
+      background: rgba(236, 253, 245, 0.7);
+    }
+
+    .concern-emoji {
+      font-size: 22px;
+      line-height: 1.2;
+      flex-shrink: 0;
+    }
+
+    .concern-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .concern-title {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--slate-900);
+      line-height: 1.35;
+    }
+
+    .concern-desc {
+      font-size: 12px;
+      color: var(--slate-500);
+      margin-top: 3px;
+    }
+
+    .check-circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1.5px solid var(--slate-300);
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      font-size: 11px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .selected .check-circle {
+      background: var(--emerald-600);
+      border-color: var(--emerald-600);
+    }
+
+    /* Lifestyle List */
+    .lifestyle-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .lifestyle-card {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 16px;
+      border: 2px solid var(--slate-200);
+      background: #ffffff;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: all 0.15s ease;
+    }
+
+    .lifestyle-card:hover {
+      border-color: var(--emerald-300);
+    }
+
+    .lifestyle-card.selected {
+      border-color: var(--emerald-600);
+      background: rgba(236, 253, 245, 0.65);
+    }
+
+    .check-square {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      border: 1.5px solid var(--slate-300);
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      font-size: 11px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .selected .check-square {
+      background: var(--emerald-600);
+      border-color: var(--emerald-600);
+    }
+
+    .lifestyle-badge {
+      display: inline-block;
+      margin-top: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--slate-100);
+      color: var(--slate-600);
+    }
+
+    .lifestyle-badge.danger {
+      background: var(--rose-100);
+      color: var(--rose-700);
+    }
+
+    /* Step 4 Online Search & Chips */
+    .search-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .search-input-wrap {
+      position: relative;
+      flex: 1;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--slate-400);
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 12px 14px 12px 36px;
+      border-radius: 12px;
+      border: 1.5px solid var(--slate-300);
+      font-size: 14px;
+      color: var(--slate-900);
+      background: #ffffff;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--emerald-500);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+    }
+
+    .btn-search {
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--emerald-600);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 13px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .btn-search:hover {
+      background: var(--emerald-700);
+    }
+
+    .search-status {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(240, 249, 255, 0.8);
+      border: 1px solid var(--sky-200);
+      font-size: 12px;
+      color: var(--sky-900);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .search-dropdown {
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 16px;
+      background: #ffffff;
+      border: 1px solid var(--slate-200);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    .dropdown-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      padding: 0 4px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--slate-500);
+    }
+
+    .dropdown-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 240px;
+      overflow-y: auto;
+    }
+
+    .candidate-btn {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--slate-200);
+      background: #ffffff;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .candidate-btn:hover {
+      border-color: var(--emerald-500);
+      background: rgba(236, 253, 245, 0.45);
+    }
+
+    .chips-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .chip-btn {
+      padding: 8px 12px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid var(--slate-200);
+      background: #ffffff;
+      color: var(--slate-700);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .chip-btn.selected {
+      background: var(--emerald-600);
+      color: #ffffff;
+      border-color: var(--emerald-600);
+    }
+
+    .selected-box {
+      padding: 16px;
+      border-radius: 16px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      margin-bottom: 24px;
+    }
+
+    .selected-box-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--slate-800);
+    }
+
+    .selected-item-row {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid var(--slate-200);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .decoded-box {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--slate-200);
+    }
+
+    .decoded-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--emerald-700);
+      margin-bottom: 6px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .ing-tag {
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--emerald-100);
+      color: var(--emerald-800);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    /* Navigation Row */
+    .nav-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--slate-100);
+    }
+
+    .btn-back {
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--slate-500);
+    }
+
+    .btn-back:hover {
+      background: var(--slate-100);
+    }
+
+    .btn-next {
+      padding: 12px 22px;
+      border-radius: 12px;
+      background: var(--emerald-600);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .btn-next:hover:not(:disabled) {
+      background: var(--emerald-700);
+    }
+
+    .btn-next:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    /* Results Screen */
+    .results-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .result-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .profile-badge {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--slate-600);
+      background: var(--slate-100);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .alert-card {
+      padding: 14px;
+      border-radius: 16px;
+      border: 1px solid;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .alert-warning {
+      background: rgba(255, 241, 242, 0.85);
+      border-color: var(--rose-200);
+      color: var(--rose-900);
+    }
+
+    .alert-info {
+      background: rgba(255, 251, 235, 0.85);
+      border-color: var(--amber-200);
+      color: var(--amber-900);
+    }
+
+    .audit-box {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+    }
+
+    .audit-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--slate-800);
+      margin-bottom: 6px;
+    }
+
+    .summary-box {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 16px;
+      background: rgba(236, 253, 245, 0.55);
+      border: 1px solid var(--emerald-200);
+    }
+
+    .summary-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .summary-col {
+      padding: 14px;
+      border-radius: 14px;
+      background: #ffffff;
+      border: 1px solid var(--slate-200);
+    }
+
+    .summary-col.strong { border-color: var(--sky-200); }
+    .summary-col.rec { border-color: var(--emerald-200); }
+
+    .summary-col-title {
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .summary-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .summary-item {
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 12px;
+    }
+
+    .summary-item.strong-bg {
+      background: rgba(240, 249, 255, 0.65);
+      border: 1px solid var(--sky-100);
+    }
+
+    .summary-item.rec-bg {
+      background: rgba(236, 253, 245, 0.65);
+      border: 1px solid var(--emerald-100);
+    }
+
+    .rec-detail-card {
+      background: #ffffff;
+      border-radius: 22px;
+      border: 1px solid var(--slate-200);
+      padding: 20px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    .rec-card-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .rank-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: var(--slate-900);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .tier-badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      color: #ffffff;
+    }
+
+    .tier-strong { background: var(--sky-600); }
+    .tier-rec { background: var(--emerald-600); }
+
+    .type-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .type-otc {
+      background: var(--sky-50);
+      color: var(--sky-700);
+      border: 1px solid var(--sky-200);
+    }
+
+    .type-hff {
+      background: var(--emerald-50);
+      color: var(--emerald-700);
+      border: 1px solid var(--emerald-200);
+    }
+
+    .nodup-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--emerald-700);
+      background: var(--emerald-50);
+      padding: 3px 9px;
+      border-radius: 8px;
+    }
+
+    .rec-reason-box {
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-100);
+      margin: 14px 0;
+    }
+
+    .rec-caution-box {
+      margin-bottom: 14px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--amber-50);
+      border: 1px solid var(--amber-200);
+      font-size: 12px;
+      color: var(--amber-800);
+      font-weight: 600;
+    }
+
+    .rec-timing-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid var(--slate-100);
+      font-size: 12px;
+    }
+
+    .timing-pill {
+      font-weight: 700;
+      color: var(--slate-900);
+      background: var(--slate-100);
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .schedule-slot {
+      padding: 14px;
+      border-radius: 16px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+    }
+
+    .slot-title {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--slate-900);
+      margin-bottom: 10px;
+    }
+
+    .slot-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      background: #ffffff;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--slate-200);
+      margin-bottom: 6px;
+    }
+
+    .slot-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .action-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .btn-dark {
+      padding: 14px 22px;
+      border-radius: 14px;
+      background: var(--slate-900);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .btn-dark:hover {
+      background: var(--slate-800);
+    }
+
+    .btn-secondary {
+      padding: 14px 22px;
+      border-radius: 14px;
+      background: var(--slate-100);
+      color: var(--slate-700);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .btn-secondary:hover {
+      background: var(--slate-200);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--slate-200);
+      background: rgba(255, 255, 255, 0.8);
+      padding: 18px 16px;
+      margin-top: 32px;
+    }
+
+    .footer-inner {
+      max-width: 768px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--slate-500);
+      text-align: center;
+    }
+
+    /* Toast */
+    .toast-box {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translate(-50%, 12px);
+      z-index: 50;
+      pointer-events: none;
+      opacity: 0;
+      transition: all 0.25s ease;
+      width: max-content;
+      max-width: calc(100vw - 32px);
+    }
+
+    .toast-box.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .toast-msg {
+      padding: 12px 18px;
+      border-radius: 14px;
+      background: var(--slate-900);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+    }
+
+    /* Responsive Desktop Breakpoints */
+    @media (min-width: 640px) {
+      .main-container { padding: 36px 24px; }
+      .card { padding: 32px; }
+      .intro-card { padding: 40px 36px; }
+      .hero-title { font-size: 34px; }
+      .hero-desc { font-size: 15px; }
+      .feature-grid { grid-template-columns: repeat(3, 1fr); }
+      .btn-full-mobile { width: auto; }
+      .age-grid { grid-template-columns: repeat(3, 1fr); }
+      .concerns-grid { grid-template-columns: repeat(2, 1fr); }
+      .summary-grid { grid-template-columns: repeat(2, 1fr); }
+      .schedule-grid { grid-template-columns: repeat(2, 1fr); }
+      .action-row { flex-direction: row; }
+      .footer-inner { flex-direction: row; text-align: left; }
+      .brand-tag { display: inline-block; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="top-header">
+    <div class="header-inner">
+      <button type="button" onclick="resetApp()" class="brand-btn">
+        <span class="brand-logo">Rx</span>
+        <div>
+          <span class="brand-title">성분매칭 랩</span>
+          <span class="brand-tag">온라인 성분 검색 · 중복 필터링</span>
+        </div>
+      </button>
+
+      <div class="header-right">
+        <div id="header-step-indicator" class="step-indicator hidden">
+          단계 <span id="header-step-num">1</span> / 4
+        </div>
+        <div class="credit-pill">
+          <span class="credit-dot"></span>
+          <span>제작·검수: <strong>Son K.H. (Pharmacist)</strong></span>
+        </div>
+      </div>
+    </div>
+    <div id="progress-container" class="progress-track hidden">
+      <div id="progress-bar" class="progress-fill" style="width: 25%"></div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="main-container">
+
+    <!-- SCREEN 0: INTRO -->
+    <section id="screen-intro" class="fade-in">
+      <div class="card intro-card">
+        <div class="pill-badge pill-emerald">
+          ✓ 온라인 의약품·건기식 성분 자동 추출 알고리즘 적용
+        </div>
+
+        <h1 class="hero-title">
+          내 몸에 딱 맞는<br />
+          <span class="accent">영양제·일반의약품</span> 찾기
+        </h1>
+        <p class="hero-desc">
+          연령·성별·생활습관과 현재 드시고 계신 제품명을 온라인으로 조회해,<br />
+          <strong>불필요한 성분 중복과 과다 복용은 걸러내고</strong> 꼭 필요한 핵심 성분만 제안합니다.
+        </p>
+
+        <div class="feature-grid">
+          <div class="feature-box">
+            <div class="feature-num num-emerald">01</div>
+            <h3>연령·성별 생애주기 반영</h3>
+            <p>10대 후반 수험생부터 60대 이상까지 성별·호르몬·학습·임신 여부를 고려한 맞춤 설계</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-num num-sky">02</div>
+            <h3>건기식 vs 일반약 구분</h3>
+            <p>일상 관리용 건강기능식품과 약국 전용 일반의약품(OTC) 명확히 분리</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-num num-amber">03</div>
+            <h3>온라인 제품 성분 자동 검색</h3>
+            <p>시판 의약품·영양제 제품명 입력 시 온라인 DB에서 유효성분을 실시간 파싱·반영</p>
+          </div>
+        </div>
+
+        <button type="button" onclick="startQuiz()" class="btn-primary btn-full-mobile">
+          <span>무료 성분 매칭 진단 시작하기 →</span>
+        </button>
+
+        <p class="sub-caption">
+          소요 시간 약 1분 · 별도 회원가입 없이 즉시 결과 확인
+        </p>
+      </div>
+    </section>
+
+    <!-- SCREEN 1: STEP 1 (GENDER & AGE) -->
+    <section id="screen-step-1" class="hidden fade-in">
+      <div class="card">
+        <div style="margin-bottom: 22px;">
+          <span class="step-eyebrow">STEP 01</span>
+          <h2 class="step-title">기본 프로필을 알려주세요</h2>
+          <p class="step-subtitle">성별과 연령대에 따라 필수 영양소 요구량과 권장 제형이 달라집니다.</p>
+        </div>
+
+        <div>
+          <label class="field-label">성별 선택</label>
+          <div class="gender-grid" id="gender-options">
+            <button type="button" onclick="selectGender('male')" data-gender="male" class="option-card gender-btn">
+              <div class="gender-flex">
+                <span class="gender-icon">♂</span>
+                <div>
+                  <div class="gender-name">남성</div>
+                  <div class="gender-sub">대사·간·활력 중심</div>
+                </div>
+              </div>
+            </button>
+            <button type="button" onclick="selectGender('female')" data-gender="female" class="option-card gender-btn">
+              <div class="gender-flex">
+                <span class="gender-icon">♀</span>
+                <div>
+                  <div class="gender-name">여성</div>
+                  <div class="gender-sub">철분·골밀도·항산화</div>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <div id="female-special-box" class="female-alert-box hidden fade-in">
+          <label class="checkbox-label">
+            <input type="checkbox" id="is-pregnant" onchange="togglePregnant(this.checked)" />
+            <div>
+              <div style="font-weight:700; font-size:13.5px; color:var(--rose-900);">현재 임신 준비 중이거나 임신·수유 중입니다</div>
+              <div style="font-size:12px; color:var(--rose-700); margin-top:3px;">
+                체크 시 태아 안전을 위해 고함량 비타민A·일부 허브 성분을 자동 배제하고 활성엽산·철분·비타민D를 우선 배정합니다.
+              </div>
+            </div>
+          </label>
+        </div>
+
+        <div>
+          <label class="field-label">연령대 선택</label>
+          <div class="age-grid" id="age-options">
+            <button type="button" onclick="selectAge('10s_student')" data-age="10s_student" class="age-btn">10대 후반 (수험생)</button>
+            <button type="button" onclick="selectAge('20s')" data-age="20s" class="age-btn">20대</button>
+            <button type="button" onclick="selectAge('30s')" data-age="30s" class="age-btn">30대</button>
+            <button type="button" onclick="selectAge('40s')" data-age="40s" class="age-btn">40대</button>
+            <button type="button" onclick="selectAge('50s')" data-age="50s" class="age-btn">50대</button>
+            <button type="button" onclick="selectAge('60s')" data-age="60s" class="age-btn">60대 이상</button>
+          </div>
+        </div>
+
+        <div class="nav-footer">
+          <button type="button" onclick="goToStep(0)" class="btn-back">← 처음으로</button>
+          <button type="button" id="btn-step1-next" onclick="goToStep(2)" disabled class="btn-next">다음 단계로 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: STEP 2 (HEALTH CONCERNS) -->
+    <section id="screen-step-2" class="hidden fade-in">
+      <div class="card">
+        <div class="step2-header">
+          <div>
+            <span class="step-eyebrow">STEP 02</span>
+            <h2 class="step-title">가장 신경 쓰이는 건강 고민은 무엇인가요?</h2>
+            <p class="step-subtitle">우선순위가 높은 항목을 <strong>최대 3개</strong>까지 선택해 주세요.</p>
+          </div>
+          <span id="concern-counter" class="counter-pill">0 / 3개 선택됨</span>
+        </div>
+
+        <div id="concerns-grid" class="concerns-grid"></div>
+
+        <div class="nav-footer">
+          <button type="button" onclick="goToStep(1)" class="btn-back">← 이전</button>
+          <button type="button" id="btn-step2-next" onclick="goToStep(3)" disabled class="btn-next">다음 단계로 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: STEP 3 (LIFESTYLE) -->
+    <section id="screen-step-3" class="hidden fade-in">
+      <div class="card">
+        <div style="margin-bottom: 20px;">
+          <span class="step-eyebrow">STEP 03</span>
+          <h2 class="step-title">생활 습관 및 주의사항을 체크해 주세요</h2>
+          <p class="step-subtitle">해당되는 항목을 모두 선택해 주세요. (없다면 바로 다음으로 넘어가세요)</p>
+        </div>
+
+        <div id="lifestyle-list" class="lifestyle-list"></div>
+
+        <div class="nav-footer">
+          <button type="button" onclick="goToStep(2)" class="btn-back">← 이전</button>
+          <button type="button" onclick="goToStep(4)" class="btn-next">다음: 복용 제품 입력 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: STEP 4 (ONLINE PRODUCT SEARCH & DEDUPLICATION) -->
+    <section id="screen-step-4" class="hidden fade-in">
+      <div class="card">
+        <div style="margin-bottom: 20px;">
+          <div class="pill-badge pill-sky" style="margin-bottom: 8px;">
+            ● 온라인 의약품·영양제 성분 실시간 조회 엔진
+          </div>
+          <h2 class="step-title">현재 드시고 계신 일반약이나 영양제가 있나요?</h2>
+          <p class="step-subtitle">
+            제품명을 입력하면 <strong>온라인 의약품·건기식 데이터베이스에서 성분을 자동 검색·추출</strong>하여 중복 추천을 차단합니다.
+          </p>
+        </div>
+
+        <div style="margin-bottom: 18px;">
+          <label class="field-label" style="font-size:12.5px;">
+            복용 중인 제품명 검색 및 추가 (예: 비맥스메타, 삐콤씨, 헤모힘, 센트룸, 우루사 등)
+          </label>
+          <div class="search-row">
+            <div class="search-input-wrap">
+              <span class="search-icon">🔍</span>
+              <input type="text" id="custom-supp-input" class="search-input"
+                placeholder="시판 의약품·영양제 이름 입력"
+                oninput="handleSearchInputDebounced(this.value)"
+                onkeydown="if(event.key==='Enter'){ event.preventDefault(); searchAndAddProduct(); }" />
+            </div>
+            <button type="button" onclick="searchAndAddProduct()" class="btn-search">성분 검색·추가</button>
+          </div>
+
+          <div id="online-search-status" class="search-status hidden">
+            <span class="spinner"></span>
+            <span id="online-search-status-text">온라인 의약품·건강기능식품 DB에서 성분을 조회하는 중...</span>
+          </div>
+
+          <div id="online-search-results-box" class="search-dropdown hidden">
+            <div class="dropdown-header">
+              <span>온라인 조회 결과 (클릭하여 내 복용 목록에 반영)</span>
+              <button type="button" onclick="closeSearchResults()" style="color:var(--slate-400);">닫기 ✕</button>
+            </div>
+            <div id="online-search-results-list" class="dropdown-list"></div>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size:12px; font-weight:700; color:var(--slate-500); margin-bottom:8px;">자주 복용하는 대표 영양제·일반약 빠른 선택</div>
+          <div id="quick-supp-chips" class="chips-wrap"></div>
+        </div>
+
+        <div class="selected-box">
+          <div class="selected-box-top">
+            <span>현재 등록된 복용 제품 (<span id="selected-supp-count">0</span>개)</span>
+            <button type="button" onclick="clearCurrentSupplements()" style="font-size:12px; color:var(--slate-400);">전체 초기화</button>
+          </div>
+
+          <div id="selected-supp-tags">
+            <span style="font-size:12px; color:var(--slate-400);">복용 중인 제품이 없다면 아래 '맞춤 성분 분석 결과 보기'를 바로 눌러주세요.</span>
+          </div>
+
+          <div id="decoded-ingredients-box" class="decoded-box hidden">
+            <div class="decoded-title">✓ 자동 감지된 기복용 핵심 성분 (추천 시 중복 제외 대상):</div>
+            <div id="decoded-ingredients-list" class="tag-list"></div>
+          </div>
+        </div>
+
+        <div class="nav-footer">
+          <button type="button" onclick="goToStep(3)" class="btn-back">← 이전</button>
+          <button type="button" onclick="generateResults()" class="btn-next" style="padding:14px 24px;">
+            맞춤 성분 분석 결과 보기 →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 5: RESULTS -->
+    <section id="screen-results" class="hidden fade-in results-stack">
+      <div class="card">
+        <div class="result-top-bar">
+          <span class="pill-badge pill-emerald">성분 매칭 리포트 완료</span>
+          <span id="result-profile-badge" class="profile-badge"></span>
+        </div>
+
+        <h2 class="step-title" style="font-size:24px; margin-bottom:8px;">
+          중복 성분을 걸러낸 <span style="color:var(--emerald-600);">최적의 맞춤 조합</span>입니다
+        </h2>
+        <p style="font-size:13.5px; color:var(--slate-600); line-height:1.6;">
+          선택하신 건강 고민과 연령·성별 요구량을 바탕으로, 현재 복용 중인 성분과 겹치지 않는 우선순위 솔루션을 도출했습니다.
+        </p>
+
+        <div id="safety-alerts-container" class="hidden"></div>
+
+        <div class="audit-box">
+          <div class="audit-title">⚗️ 중복 성분 필터링 내역</div>
+          <div id="dedup-audit-content" style="font-size:12px; color:var(--slate-600); line-height:1.6;"></div>
+        </div>
+
+        <div class="summary-box">
+          <div class="summary-header">
+            <div style="font-size:13.5px; font-weight:800; color:var(--slate-900); display:flex; align-items:center; gap:6px;">
+              <span style="background:var(--emerald-600); color:#fff; font-size:10px; padding:2px 6px; border-radius:5px;">Rx</span>
+              <span>요약형 맞춤 추천 리스트</span>
+            </div>
+            <span style="font-size:11px; font-weight:700; color:var(--emerald-700);">성분 중복 제외 완료</span>
+          </div>
+
+          <div class="summary-grid">
+            <div class="summary-col strong">
+              <div class="summary-col-title" style="color:var(--sky-800);">★ 강력추천 조합</div>
+              <ul id="summary-strong-list" class="summary-list"></ul>
+            </div>
+
+            <div class="summary-col rec">
+              <div class="summary-col-title" style="color:var(--emerald-800);">✓ 권장 추천조합</div>
+              <ul id="summary-recommended-list" class="summary-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; padding:0 4px;">
+          <h3 style="font-size:17px; font-weight:800; color:var(--slate-900);">추천 영양제 · 일반의약품 TOP 조합 상세</h3>
+          <span style="font-size:11.5px; color:var(--slate-500);">상세 가이드</span>
+        </div>
+        <div id="recommendations-list" style="display:flex; flex-direction:column; gap:14px;"></div>
+      </div>
+
+      <div class="card">
+        <h3 style="font-size:17px; font-weight:800; color:var(--slate-900); margin-bottom:4px;">흡수율을 높이는 하루 복용 스케줄</h3>
+        <p style="font-size:12px; color:var(--slate-500); margin-bottom:16px;">
+          기존 복용 제품과 신규 추천 성분의 흡수 간섭(미네랄 경쟁, 위장 자극, 수면 방해)을 피하도록 시간대를 배분했습니다.
+        </p>
+        <div id="schedule-grid" class="schedule-grid"></div>
+      </div>
+
+      <div class="card" style="text-align:center;">
+        <div class="action-row">
+          <button type="button" onclick="copyResultSummary()" class="btn-dark">
+            📋 약국 상담용 결과 요약 복사하기
+          </button>
+          <button type="button" onclick="resetApp()" class="btn-secondary">
+            ↻ 처음부터 다시 검사하기
+          </button>
+        </div>
+
+        <p style="font-size:11px; color:var(--slate-400); line-height:1.6;">
+          ※ 본 결과는 성분 중복 방지 및 일반적인 영양·약학 정보 제공을 위한 참고용 가이드입니다. 질환 치료 중인 경우 또는 일반의약품 구매 시에는 반드시 약사·의사와 상의 후 복용하시기 바랍니다.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Credit -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <span>성분매칭 랩 · 맞춤형 영양제·일반의약품 자가진단</span>
+        <span style="margin:0 6px; color:var(--slate-300);">|</span>
+        <span style="color:var(--slate-400);">최종 업데이트: 2026. 12. 14.</span>
+      </div>
+      <span style="font-weight:700; color:var(--slate-700);">제작·검수: Son K.H. (Pharmacist)</span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast-box" class="toast-box">
+    <div id="toast-message" class="toast-msg"></div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. MASTER KNOWLEDGE BASE & INGREDIENT TAXONOMY
+    // =========================================================================
+    const INGREDIENT_TAXONOMY = [
+      { key: 'vit_b_complex', name: '비타민B군', patterns: ['비타민b', '비타민 b', '티아민', '리보플라빈', '니코틴산', '피리독신', '시아노코발라민', '판토텐산', '비오틴', 'thiamine', 'riboflavin', 'pyridoxine', 'cobalamin', 'niacinamide', 'vitamin b'] },
+      { key: 'vit_b1_active', name: '활성비타민B1', patterns: ['벤포티아민', '푸르설티아민', '비스벤티아민', 'benfotiamine', 'fursultiamine'] },
+      { key: 'vit_c', name: '비타민C', patterns: ['비타민c', '비타민 c', '아스코르브산', '아스코르빈산', 'ascorbic', 'vitamin c'] },
+      { key: 'vit_d', name: '비타민D', patterns: ['비타민d', '비타민 d', '콜레칼시페롤', '에르고칼시페롤', 'cholecalciferol', 'vitamin d', 'd3'] },
+      { key: 'vit_a', name: '비타민A', patterns: ['비타민a', '비타민 a', '레티놀', '베타카로틴', 'retinol', 'beta-carotene', 'vitamin a'] },
+      { key: 'vit_e', name: '비타민E', patterns: ['비타민e', '비타민 e', '토코페롤', 'tocopherol', 'vitamin e'] },
+      { key: 'zinc', name: '아연', patterns: ['아연', '글루콘산아연', '산화아연', 'zinc'] },
+      { key: 'magnesium', name: '마그네슘', patterns: ['마그네슘', '산화마그네슘', '글리시네이트', '말레이트', 'magnesium'] },
+      { key: 'calcium', name: '칼슘', patterns: ['칼슘', '탄산칼슘', '구연산칼슘', '어골칼슘', '해조칼슘', 'calcium'] },
+      { key: 'iron', name: '철분', patterns: ['철분', '글루콘산철', '푸마르산철', '황산제일철', '헴철', '철단백', 'iron', 'ferrous', 'ferric'] },
+      { key: 'folate', name: '엽산', patterns: ['엽산', '폴산', '메타폴린', '메틸테트라히드로폴레이트', 'folic acid', 'folate'] },
+      { key: 'omega3', name: '오메가3(EPA/DHA)', patterns: ['오메가3', '오메가-3', '에이코사펜타엔산', '도코사헥사엔산', 'epa', 'dha', 'omega-3', 'omega 3', '어유', '크릴'] },
+      { key: 'lutein', name: '루테인·지아잔틴', patterns: ['루테인', '지아잔틴', '마리골드', '아스타잔틴', '헤마토코쿠스', 'lutein', 'zeaxanthin', 'astaxanthin'] },
+      { key: 'probiotics', name: '프로바이오틱스', patterns: ['유산균', '프로바이오틱스', '락토바실러스', '비피도박테리움', '비피더스', '낙산균', '사카로미세스', 'probiotic', 'lactobacillus', 'bifidobacterium'] },
+      { key: 'udca', name: 'UDCA(우르소데옥시콜산)', patterns: ['우르소데옥시콜산', '우르소데스옥시콜산', 'udca', 'ursodeoxycholic'] },
+      { key: 'milk_thistle', name: '밀크씨슬(실리마린)', patterns: ['밀크씨슬', '실리마린', '카르두스마리아누스', 'milk thistle', 'silymarin'] },
+      { key: 'coq10', name: '코엔자임Q10', patterns: ['코엔자임q10', '코엔자임큐텐', '유비데카레논', '유비퀴놀', 'coenzyme q10', 'coq10', 'ubidecarenone'] },
+      { key: 'arginine', name: 'L-아르기닌', patterns: ['아르기닌', '시트룰린', '오르니틴', 'arginine', 'citrulline'] },
+      { key: 'brain_focus', name: '글루타민·테아닌·포스파티딜세린', patterns: ['글루타민', '테아닌', '포스파티딜세린', '은행엽', 'glutamine', 'theanine', 'phosphatidylserine'] },
+      { key: 'joint_complex', name: '관절복합성분(콘드로이틴·MSM)', patterns: ['콘드로이틴', 'msm', '식이유황', '보스웰리아', '글루코사민', '초록입홍합', 'chondroitin', 'glucosamine'] },
+      { key: 'collagen', name: '콜라겐·글루타치온', patterns: ['콜라겐', '글루타치온', '히알루론산', 'collagen', 'glutathione'] },
+      { key: 'biotin', name: '비오틴', patterns: ['비오틴', 'biotin'] },
+    ];
+
+    const CONCERNS_DATA = [
+      { id: 'focus_study', title: '집중력 저하 · 기억력 · 수험생 두뇌 피로', desc: '글루타민·비타민B군(OTC), 테아닌·포스파티딜세린(PS)', icon: '🎓' },
+      { id: 'fatigue', title: '만성 피로 · 기력 저하 · 아침 기상 어려움', desc: '활성비타민 B군, 아르기닌·시트룰린, 코엔자임Q10', icon: '⚡' },
+      { id: 'eye', title: '눈의 피로 · 뻑뻑함 · 모니터/스마트폰 과다', desc: '루테인·지아잔틴, 아스타잔틴, rTG 오메가3', icon: '👁️' },
+      { id: 'gut', title: '위장 장애 · 잦은 소화불량 · 배변 불규칙', desc: '프로바이오틱스, 소화효소·이담제(OTC), 매스틱검', icon: '🌿' },
+      { id: 'muscle_sleep', title: '육체 피로 · 눈떨림(근육 경련) · 수면의 질 저하', desc: '마그네슘, L-테아닌, 감태추출물', icon: '🌙' },
+      { id: 'liver', title: '음주 잦음 · 간 수치 관리 · 숙취 회복', desc: 'UDCA(우르소데옥시콜산 OTC), 밀크씨슬(실리마린)', icon: '🛡️' },
+      { id: 'vascular', title: '혈행 개선 · 중성지방 · 혈압/콜레스테롤 관리', desc: 'rTG 오메가3, 코엔자임Q10, 나토키나제·홍국', icon: '❤️' },
+      { id: 'joint_bone', title: '관절·뼈 건강 · 잦은 운동 · 골다공증 예방', desc: '칼슘·마그네슘·비타민D·K2, MSM·콘드로이틴(OTC)', icon: '🦴' },
+      { id: 'skin_hair', title: '피부 탄력 · 모발/손톱 약화 · 항산화 케어', desc: '비타민C, 비오틴·판토텐산, 저분자 콜라겐·글루타치온', icon: '✨' },
+      { id: 'immunity', title: '면역력 저하 · 잦은 구내염·감기 몸살', desc: '비타민D3, 아연, 프로폴리스·베타글루칸', icon: '🧬' },
+    ];
+
+    const LIFESTYLE_DATA = [
+      { id: 'indoor', title: '실내 활동(학습·근무) 위주로 햇빛을 쬐는 시간이 하루 20분 미만이다', badge: '비타민D 결핍 위험' },
+      { id: 'caffeine', title: '커피·에너지음료 등 카페인을 하루 2잔 이상 마신다', badge: '마그네슘·비타민B·철분 소모' },
+      { id: 'fatty_diet', title: '육류·배달·기름진 음식 섭취가 잦고 채소·생선 섭취가 적다', badge: '오메가3·담즙/소화효소 필요' },
+      { id: 'blood_meds', title: '현재 혈압약, 아스피린 등 항혈전제(혈액순환제)를 복용 중이다', badge: '성분 상호작용 주의' },
+      { id: 'weak_stomach', title: '위장이 약해 빈속에 영양제를 먹으면 속쓰림이나 울렁거림이 생긴다', badge: '식후 복용·저자극 제형 우선' },
+    ];
+
+    const COMMON_SUPPLEMENTS = [
+      { id: 'multi', label: '종합비타민 (센트룸·얼라이브 등)', ingredients: ['vit_b_complex', 'vit_c', 'vit_d', 'zinc', 'vit_a'], ingredientNames: ['비타민B군', '비타민C', '비타민D', '아연', '비타민A'], source: '빠른 선택' },
+      { id: 'high_vit_b', label: '고함량 비타민B군 (임팩타민·벤포벨·아로나민)', ingredients: ['vit_b_complex', 'vit_b1_active', 'zinc'], ingredientNames: ['활성비타민B1', '비타민B군', '아연'], source: '빠른 선택' },
+      { id: 'brain_otc', label: '수험생·두뇌 피로제 (글루콤·테아닌 등)', ingredients: ['brain_focus', 'vit_b_complex'], ingredientNames: ['글루타민·테아닌·포스파티딜세린', '비타민B12'], source: '빠른 선택' },
+      { id: 'omega3', label: '오메가3', ingredients: ['omega3'], ingredientNames: ['오메가3(EPA/DHA)'], source: '빠른 선택' },
+      { id: 'magnesium', label: '마그네슘', ingredients: ['magnesium'], ingredientNames: ['마그네슘'], source: '빠른 선택' },
+      { id: 'vit_d', label: '비타민D 단독제', ingredients: ['vit_d'], ingredientNames: ['비타민D'], source: '빠른 선택' },
+      { id: 'lutein', label: '루테인 / 눈영양제', ingredients: ['lutein', 'vit_a'], ingredientNames: ['루테인·지아잔틴', '비타민A'], source: '빠른 선택' },
+      { id: 'probiotics', label: '유산균 (프로바이오틱스)', ingredients: ['probiotics'], ingredientNames: ['프로바이오틱스'], source: '빠른 선택' },
+      { id: 'liver_care', label: '밀크씨슬 / 우루사(UDCA)', ingredients: ['milk_thistle', 'udca'], ingredientNames: ['밀크씨슬(실리마린)', 'UDCA(우르소데옥시콜산)'], source: '빠른 선택' },
+      { id: 'iron', label: '철분제', ingredients: ['iron'], ingredientNames: ['철분'], source: '빠른 선택' },
+      { id: 'calcium', label: '칼슘제 (칼마디)', ingredients: ['calcium', 'magnesium', 'vit_d'], ingredientNames: ['칼슘', '마그네슘', '비타민D'], source: '빠른 선택' },
+      { id: 'vit_c', label: '비타민C (메가도스 포함)', ingredients: ['vit_c'], ingredientNames: ['비타민C'], source: '빠른 선택' },
+      { id: 'arginine', label: '아르기닌 / 활력앰플', ingredients: ['arginine'], ingredientNames: ['L-아르기닌'], source: '빠른 선택' },
+    ];
+
+    const LOCAL_PRODUCT_DB = [
+      { brand: '비맥스 메타정 (GC녹십자)', category: '일반의약품', rawText: '벤포티아민, 비스벤티아민, 리보플라빈, 니코틴산아미드, 판토텐산칼슘, 피리독신염산염, 비오틴, 폴산, 시아노코발라민, 산화아연, 감마오리자놀', ingredients: ['vit_b1_active', 'vit_b_complex', 'zinc', 'folate'], ingredientNames: ['활성비타민B1', '비타민B군', '아연', '엽산'] },
+      { brand: '비맥스 액티브정 (GC녹십자)', category: '일반의약품', rawText: '벤포티아민, 리보플라빈, 니코틴산아미드, 판토텐산칼슘, 피리독신염산염, 시아노코발라민, 비타민C, 비타민D, 산화아연', ingredients: ['vit_b1_active', 'vit_b_complex', 'vit_c', 'vit_d', 'zinc'], ingredientNames: ['활성비타민B1', '비타민B군', '비타민C', '비타민D', '아연'] },
+      { brand: '임팩타민 프리미엄정 (대웅제약)', category: '일반의약품', rawText: '벤포티아민, 리보플라빈, 니코틴산아미드, 판토텐산칼슘, 피리독신염산염, 폴산, 시아노코발라민, 비오틴, 아스코르브산, 토코페롤, 산화아연, 우르소데옥시콜산', ingredients: ['vit_b1_active', 'vit_b_complex', 'vit_c', 'vit_e', 'zinc', 'udca', 'folate'], ingredientNames: ['활성비타민B1', '비타민B군', '비타민C', '비타민E', '아연', 'UDCA(우르소데옥시콜산)', '엽산'] },
+      { brand: '임팩타민 케어정 (대웅제약)', category: '일반의약품', rawText: '벤포티아민, 피리독신염산염, 폴산, 시아노코발라민, 코엔자임Q10, 산화아연, 비타민D', ingredients: ['vit_b1_active', 'vit_b_complex', 'folate', 'coq10', 'zinc', 'vit_d'], ingredientNames: ['활성비타민B1', '비타민B군', '엽산', '코엔자임Q10', '아연', '비타민D'] },
+      { brand: '벤포벨 에스정 (종근당)', category: '일반의약품', rawText: '벤포티아민, 비스벤티아민, 리보플라빈, 니코틴산아미드, 판토텐산칼슘, 피리독신염산염, 비오틴, 폴산, 메코발라민, 우르소데옥시콜산, 산화아연, 비타민D', ingredients: ['vit_b1_active', 'vit_b_complex', 'udca', 'zinc', 'vit_d', 'folate'], ingredientNames: ['활성비타민B1', '비타민B군', 'UDCA(우르소데옥시콜산)', '아연', '비타민D', '엽산'] },
+      { brand: '아로나민 골드정 (일동제약)', category: '일반의약품', rawText: '푸르설티아민, 리보플라빈부티레이트, 피리독살포스페이트수화물, 히드록소코발라민아세트산염, 토코페롤아세테이트, 아스코르브산', ingredients: ['vit_b1_active', 'vit_b_complex', 'vit_c', 'vit_e'], ingredientNames: ['활성비타민B1', '비타민B군', '비타민C', '비타민E'] },
+      { brand: '아로나민 씨플러스정 (일동제약)', category: '일반의약품', rawText: '푸르설티아민, 리보플라빈, 피리독신염산염, 시아노코발라민, 아스코르브산 600mg, 토코페롤, 산화아연, 비오틴, 철분', ingredients: ['vit_b1_active', 'vit_b_complex', 'vit_c', 'vit_e', 'zinc', 'iron'], ingredientNames: ['활성비타민B1', '비타민B군', '비타민C', '비타민E', '아연', '철분'] },
+      { brand: '삐콤씨 파워정 (유한양행)', category: '일반의약품', rawText: '벤포티아민, 리보플라빈, 니코틴산아미드, 판토텐산칼슘, 피리독신염산염, 시아노코발라민, 아스코르브산, 토코페롤, 비타민D, 산화아연', ingredients: ['vit_b1_active', 'vit_b_complex', 'vit_c', 'vit_e', 'vit_d', 'zinc'], ingredientNames: ['활성비타민B1', '비타민B군', '비타민C', '비타민E', '비타민D', '아연'] },
+      { brand: '메가트루 포커스정 (유한양행)', category: '일반의약품', rawText: '벤포티아민, 리보플라빈, 피리독신, 시아노코발라민, 글루타민, 산화마그네슘, 산화아연, 비타민D, 비타민E', ingredients: ['vit_b1_active', 'vit_b_complex', 'brain_focus', 'magnesium', 'zinc', 'vit_d'], ingredientNames: ['활성비타민B1', '비타민B군', '글루타민·테아닌·포스파티딜세린', '마그네슘', '아연', '비타민D'] },
+      { brand: '글루콤액 (고려제약)', category: '일반의약품', rawText: '코바마미드(활성비타민B12), L-글루타민, L-아르기닌, 필수아미노산', ingredients: ['brain_focus', 'vit_b_complex', 'arginine'], ingredientNames: ['글루타민·테아닌·포스파티딜세린', '비타민B12', 'L-아르기닌'] },
+      { brand: '우루사정 100mg / 복합우루사 (대웅제약)', category: '일반의약품', rawText: '우르소데옥시콜산(UDCA), 티아민질산염, 리보플라빈, 타우린', ingredients: ['udca', 'vit_b_complex'], ingredientNames: ['UDCA(우르소데옥시콜산)', '비타민B군'] },
+      { brand: '가네진연질캡슐 / 가네톡액', category: '일반의약품', rawText: '카르두스마리아누스엑스(실리마린), 티아민, 리보플라빈, 피리독신, 시아노코발라민', ingredients: ['milk_thistle', 'vit_b_complex'], ingredientNames: ['밀크씨슬(실리마린)', '비타민B군'] },
+      { brand: '훼로바유서방정 (부광약품)', category: '일반의약품', rawText: '건조황산제일철 256mg (철분 80mg)', ingredients: ['iron'], ingredientNames: ['철분'] },
+      { brand: '볼그레액 / 헤모큐액', category: '일반의약품', rawText: '철단백추출물(철분 40mg)', ingredients: ['iron'], ingredientNames: ['철분'] },
+      { brand: '마그비스피드액 / 마그비감마 (유한양행)', category: '일반의약품', rawText: '글리세로인산마그네슘, 피리독신염산염(비타민B6), 리보플라빈', ingredients: ['magnesium', 'vit_b_complex'], ingredientNames: ['마그네슘', '비타민B군'] },
+      { brand: '콘드로이틴 / 조인스 / 콘드라민정', category: '일반의약품', rawText: '콘드로이틴설페이트나트륨 800mg, 벤포티아민, 리보플라빈, 피리독신, 시아노코발라민', ingredients: ['joint_complex', 'vit_b1_active', 'vit_b_complex'], ingredientNames: ['관절복합성분(콘드로이틴·MSM)', '활성비타민B1', '비타민B군'] },
+      { brand: '판시딜캡슐 (동국제약)', category: '일반의약품', rawText: '약용효모, 케라틴, 티아민질산염, 판토텐산칼슘, L-시스틴', ingredients: ['vit_b_complex', 'biotin'], ingredientNames: ['비타민B군', '비오틴·모발영양'] },
+      { brand: '센트룸 맨 / 우먼 / 실버', category: '건강기능식품', rawText: '비타민A, 비타민B군, 비타민C, 비타민D, 비타민E, 엽산, 비오틴, 칼슘, 마그네슘, 아연', ingredients: ['vit_a', 'vit_b_complex', 'vit_c', 'vit_d', 'vit_e', 'folate', 'biotin', 'calcium', 'magnesium', 'zinc'], ingredientNames: ['비타민A', '비타민B군', '비타민C', '비타민D', '비타민E', '엽산', '비오틴', '칼슘', '마그네슘', '아연'] },
+      { brand: '얼라이브 원스데일리 멀티비타민', category: '건강기능식품', rawText: '비타민A, 비타민B군 고함량, 비타민C, 비타민D, 비타민E, 엽산, 비오틴, 아연, 마그네슘', ingredients: ['vit_a', 'vit_b_complex', 'vit_c', 'vit_d', 'vit_e', 'folate', 'biotin', 'zinc', 'magnesium'], ingredientNames: ['비타민A', '비타민B군', '비타민C', '비타민D', '비타민E', '엽산', '비오틴', '아연', '마그네슘'] },
+      { brand: '오쏘몰 이뮨 (Orthomol Immun)', category: '건강기능식품', rawText: '비타민C, 비타민E, 비타민B군, 비타민A, 비타민D, 엽산, 비오틴, 아연, 철분', ingredients: ['vit_c', 'vit_e', 'vit_b_complex', 'vit_a', 'vit_d', 'folate', 'biotin', 'zinc', 'iron'], ingredientNames: ['비타민C', '비타민E', '비타민B군', '비타민A', '비타민D', '엽산', '비오틴', '아연', '철분'] },
+      { brand: '락토핏 골드 / 코어 (종근당건강)', category: '건강기능식품', rawText: '프로바이오틱스 유산균, 산화아연', ingredients: ['probiotics', 'zinc'], ingredientNames: ['프로바이오틱스', '아연'] },
+      { brand: '드시모네 4500 / 데일리', category: '건강기능식품', rawText: '고함량 프로바이오틱스 8종 유산균', ingredients: ['probiotics'], ingredientNames: ['프로바이오틱스'] },
+      { brand: '아이클리어 루테인지아잔틴 (종근당건강)', category: '건강기능식품', rawText: '마리골드꽃추출물(루테인·지아잔틴), 비타민A, 비타민E, 산화아연', ingredients: ['lutein', 'vit_a', 'vit_e', 'zinc'], ingredientNames: ['루테인·지아잔틴', '비타민A', '비타민E', '아연'] },
+      { brand: '프로메가 알티지 오메가3 (종근당건강)', category: '건강기능식품', rawText: 'EPA 및 DHA 함유 유지(rTG 오메가3), 비타민E', ingredients: ['omega3', 'vit_e'], ingredientNames: ['오메가3(EPA/DHA)', '비타민E'] },
+      { brand: '라라올라액 (이니스트/한미)', category: '일반의약품', rawText: 'L-아스파르트산-L-아르기닌수화물 5,000mg', ingredients: ['arginine'], ingredientNames: ['L-아르기닌'] },
+    ];
+
+    const RECOMMENDATION_CATALOG = [
+      { id: 'rec_otc_brain', type: 'OTC', typeLabel: '일반의약품 (약국 전용)', shortSummary: '집중력·두뇌 신경 피로 회복', name: 'L-글루타민 + 활성비타민 B1·B6·B12 두뇌·육체 피로제', spec: '1일 1~2회 (L-글루타민·인산·비타민B1·B6·B12·비타민E 복합)', coreIngredients: ['brain_focus'], excludeIfPresent: ['brain_focus'], timing: 'morning_after', timingLabel: '아침 식후 (오전 집중 시간대 전)', reasonTemplate: '뇌의 에너지 대사와 신경전달물질 합성에 관여하는 L-글루타민과 고단위 비타민B군이 수험생·직장인의 집중력 저하와 정신적 피로를 빠르게 회복합니다.', pregnancySafe: false },
+      { id: 'rec_otc_vitb', type: 'OTC', typeLabel: '일반의약품 (약국 전용)', shortSummary: '만성 육체 피로·에너지 대사 개선', name: '활성비타민 B1(벤포티아민·푸르설티아민) 고함량 복합제', spec: '1일 1정 (벤포티아민 50~100mg + B2·B6·B12 + 감마오리자놀)', coreIngredients: ['vit_b_complex', 'vit_b1_active'], excludeIfPresent: ['vit_b_complex', 'vit_b1_active'], timing: 'morning_after', timingLabel: '아침 식후 즉시', reasonTemplate: '일반 티아민보다 생체이용률이 높은 활성형 비타민B1이 육체 피로와 에너지 대사를 즉각적으로 끌어올립니다.', pregnancySafe: true },
+      { id: 'rec_otc_udca', type: 'OTC', typeLabel: '일반의약품 (약국 전용)', shortSummary: '간 대사·담즙 분비 및 소화 불량 개선', name: 'UDCA(우르소데옥시콜산) + 비타민B 복합 간·소화 개선제', spec: '1일 1~2회 (UDCA 50~100mg + 티아민·리보플라빈)', coreIngredients: ['udca'], excludeIfPresent: ['udca'], timing: 'lunch_after', timingLabel: '점심 또는 저녁 식후', reasonTemplate: '담즙 분비를 촉진해 간 내 노폐물 배출과 지방 소화불량·만성 피로 개선에 직접 작용하는 약국 전용 일반의약품입니다.', pregnancySafe: false },
+      { id: 'rec_otc_joint', type: 'OTC', typeLabel: '일반의약품 (약국 전용)', shortSummary: '관절 연골 보호 및 말초신경통 완화', name: '콘드로이틴 설페이트 + 활성비타민 B군 관절·신경통약', spec: '1일 1~2회 (콘드로이틴나트륨 800mg + 벤포티아민·B6·B12)', coreIngredients: ['joint_complex'], excludeIfPresent: ['joint_complex'], timing: 'morning_after', timingLabel: '아침 식후', reasonTemplate: '연골 탄성 유지에 관여하는 고순도 콘드로이틴과 말초신경 회복 비타민이 결합된 약국 전용 관절·근육통 일반의약품입니다.', pregnancySafe: false },
+      { id: 'rec_otc_iron', type: 'OTC', typeLabel: '일반의약품 / 건강기능식품', shortSummary: '빈혈 예방 및 철분·활성엽산 보충', name: '고함량 철분(글루콘산철/헴철) + 활성엽산 + 비타민C 복합제', spec: '철분 14~24mg + 활성형 엽산 400~600mcg', coreIngredients: ['iron', 'folate'], excludeIfPresent: ['iron'], timing: 'morning_empty', timingLabel: '아침 식전 (위장 불편 시 식후)', reasonTemplate: '가임기 여성 및 임신 준비기 필수 영양소로, 위장 장애가 적은 철분 형태와 흡수 보조 비타민C를 함께 설계했습니다.', pregnancySafe: true },
+      { id: 'rec_hff_focus_theanine', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '긴장 완화 및 인지력·기억력 유지', name: 'L-테아닌 + 포스파티딜세린(PS) 인지력·긴장 완화 포뮬러', spec: 'L-테아닌 200mg + 포스파티딜세린 300mg', coreIngredients: ['brain_focus'], excludeIfPresent: ['brain_focus'], timing: 'lunch_after', timingLabel: '점심 식후 또는 시험·업무 1시간 전', reasonTemplate: '카페인 없이 알파(α)파 발생을 유도해 시험 불안과 긴장을 완화하고, 뇌 세포막 구성 성분인 포스파티딜세린이 기억력 유지를 돕습니다.', pregnancySafe: false },
+      { id: 'rec_hff_omega3', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '혈행·중성지방 및 안구 건조 보호', name: '초임계 rTG 오메가3 (EPA 및 DHA 함유 유지)', spec: '1일 900~1,000mg 이상 (비타민E 항산화 배합 권장)', coreIngredients: ['omega3'], excludeIfPresent: ['omega3'], timing: 'dinner_after', timingLabel: '저녁 식후 (기름진 식사 직후)', reasonTemplate: '혈중 중성지방 개선과 혈행 건강은 물론, 건조한 눈의 망막 지질층과 두뇌 DHA 보충에 필수적인 불포화지방산입니다.', pregnancySafe: true },
+      { id: 'rec_hff_magnesium', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '신경·근육 이완 및 숙면 보조', name: '유기염 킬레이트 마그네슘 (글리시네이트·말레이트)', spec: '1일 원소 마그네슘 300~350mg', coreIngredients: ['magnesium'], excludeIfPresent: ['magnesium'], timing: 'before_bed', timingLabel: '취침 1시간 전', reasonTemplate: '산화마그네슘 대비 위장 자극과 설사 부작용이 적으며, 신경 안정·근육 이완 및 수면의 질 향상에 도움을 줍니다.', pregnancySafe: true },
+      { id: 'rec_hff_lutein', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '황반색소 보호 및 눈 조절 피로 완화', name: '루테인·지아잔틴 + 아스타잔틴(헤마토코쿠스) 복합제', spec: '루테인·지아잔틴 20mg + 아스타잔틴 4~6mg', coreIngredients: ['lutein'], excludeIfPresent: ['lutein'], timing: 'morning_after', timingLabel: '아침 식후 (지용성 흡수)', reasonTemplate: '황반색소 밀도 유지(루테인·지아잔틴)와 눈의 조절 근육 피로 완화(아스타잔틴)를 동시에 케어합니다.', pregnancySafe: false },
+      { id: 'rec_hff_probiotics', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '장내 유익균 균형 및 배변·면역 관리', name: '장용성 멀티균주 프로바이오틱스 (보장균수 100억 CFU)', spec: '1일 1캡슐 (락토바실러스 + 비피더스균 복합)', coreIngredients: ['probiotics'], excludeIfPresent: ['probiotics'], timing: 'morning_empty', timingLabel: '아침 기상 직후 (물 한 잔과 함께)', reasonTemplate: '장내 유익균 증식과 배변 활동 원활화를 돕고, 장 점막 면역 밸런스를 안정화합니다.', pregnancySafe: true },
+      { id: 'rec_hff_vitd_k2', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '실내 생활 비타민D3 및 칼슘 흡수 유도', name: '고함량 비타민D3 + 비타민K2(MK-7) 복합제', spec: '비타민D3 2,000 IU + 비타민K2 75mcg', coreIngredients: ['vit_d'], excludeIfPresent: ['vit_d'], timing: 'lunch_after', timingLabel: '점심 식후', reasonTemplate: '실내 생활로 부족해진 비타민D 수치를 보충하고, 비타민K2가 칼슘이 혈관이 아닌 뼈로 흡수되도록 유도합니다.', pregnancySafe: true },
+      { id: 'rec_hff_calmagd', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '골밀도 유지 및 뼈·근육 균형 배합', name: '어골/해조 칼슘 + 마그네슘 + 비타민D + K2 (2:1 황금비율)', spec: '칼슘 300~500mg + 마그네슘 150~250mg + 비타민D 1,000 IU', coreIngredients: ['calcium', 'magnesium', 'vit_d'], excludeIfPresent: ['calcium'], timing: 'dinner_after', timingLabel: '저녁 식후 (위산 분비 시 흡수율 상승)', reasonTemplate: '골밀도 감소가 시작되는 연령대에 맞춰 흡수율이 높은 비소성 칼슘과 마그네슘을 균형 있게 배합했습니다.', pregnancySafe: true },
+      { id: 'rec_hff_coq10', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '심혈관 항산화 및 혈압 관리 보조', name: '환원형/고순도 코엔자임Q10 (CoQ10) + 셀레늄', spec: '1일 100mg (식약처 일일 최대 권장함량)', coreIngredients: ['coq10'], excludeIfPresent: ['coq10'], timing: 'lunch_after', timingLabel: '점심 식후', reasonTemplate: '심장 근육의 에너지 생성과 높은 혈압 감소에 도움을 주며, 세포 노화를 막는 강력한 지용성 항산화제입니다.', pregnancySafe: false },
+      { id: 'rec_hff_skin_biotin', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '피부 탄력 및 모발·손톱 케어', name: '저분자 피쉬콜라겐 + 비오틴 + 리포좀 비타민C', spec: '콜라겐 1,000~2,000mg + 비오틴 500~1,000mcg + 비타민C 500mg', coreIngredients: ['collagen', 'biotin', 'vit_c'], excludeIfPresent: ['collagen', 'biotin'], timing: 'before_bed', timingLabel: '취침 전 또는 저녁 식후', reasonTemplate: '피부 진피층 탄력과 케라틴(모발·손톱) 합성을 돕고, 콜라겐 생합성의 필수 조효소인 비타민C를 결합했습니다.', pregnancySafe: true },
+      { id: 'rec_hff_zinc_propolis', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '정상 면역기능 및 구강 항산화 케어', name: '글루콘산 아연 + 수용성 프로폴리스 구강·면역 케어', spec: '아연 8.5~15mg + 플라보노이드 17mg', coreIngredients: ['zinc'], excludeIfPresent: ['zinc'], timing: 'lunch_after', timingLabel: '점심 식후 (빈속 복용 시 울렁거림 방지)', reasonTemplate: '정상적인 면역기능과 세포분열에 필수적인 아연과 구강 항산화 작용을 하는 프로폴리스 조합입니다.', pregnancySafe: true },
+      { id: 'rec_hff_arginine', type: 'HFF', typeLabel: '건강기능식품', shortSummary: '말초 혈류 순환 및 즉각 활력 부스팅', name: '고함량 L-아르기닌 + L-시트룰린 + 타우린 활력 포뮬러', spec: 'L-아르기닌 3,000~5,000mg + 오르니틴·타우린', coreIngredients: ['arginine'], excludeIfPresent: ['arginine'], timing: 'morning_empty', timingLabel: '아침 공복 또는 운동 30분 전', reasonTemplate: '산화질소(NO) 생성을 촉진해 말초 혈류 순환과 운동 수행 능력, 만성 피로 회복을 빠르게 지원합니다.', pregnancySafe: false },
+    ];
+
+    // =========================================================================
+    // 2. APPLICATION STATE
+    // =========================================================================
+    const state = {
+      step: 0,
+      gender: null,
+      isPregnant: false,
+      age: null,
+      concerns: [],
+      lifestyles: [],
+      currentSupps: [],
+      lastResults: null,
+      latestOnlineCandidates: [],
+    };
+
+    const AGE_LABELS = {
+      '10s_student': '10대 후반 (수험생)',
+      '20s': '20대',
+      '30s': '30대',
+      '40s': '40대',
+      '50s': '50대',
+      '60s': '60대 이상',
+    };
+
+    // =========================================================================
+    // 3. ONLINE PRODUCT INGREDIENT LOOKUP & EXTRACTION ENGINE
+    // =========================================================================
+    function extractIngredientsFromText(text) {
+      const normalized = String(text || '').toLowerCase().replace(/\s+/g, ' ');
+      const matchedKeys = new Set();
+      const matchedNames = new Set();
+
+      INGREDIENT_TAXONOMY.forEach((tax) => {
+        if (tax.patterns.some((pat) => normalized.includes(pat))) {
+          matchedKeys.add(tax.key);
+          matchedNames.add(tax.name);
+        }
+      });
+
+      return {
+        ingredients: Array.from(matchedKeys),
+        ingredientNames: Array.from(matchedNames),
+      };
+    }
+
+    function stripHtmlTags(html) {
+      const tmp = document.createElement('div');
+      tmp.innerHTML = html;
+      return (tmp.textContent || tmp.innerText || '').trim();
+    }
+
+    async function queryOnlineSources(query) {
+      const cleanQuery = query.trim();
+      const results = [];
+      const seenTitles = new Set();
+
+      const qLower = cleanQuery.toLowerCase().replace(/\s+/g, '');
+      LOCAL_PRODUCT_DB.forEach((item) => {
+        const brandNorm = item.brand.toLowerCase().replace(/\s+/g, '');
+        if (brandNorm.includes(qLower) || qLower.includes(brandNorm.split('(')[0])) {
+          seenTitles.add(item.brand);
+          results.push({
+            title: item.brand,
+            category: item.category,
+            rawSnippet: item.rawText,
+            ingredients: item.ingredients,
+            ingredientNames: item.ingredientNames,
+            sourceBadge: '국내 의약품·건기식 표준 DB',
+          });
+        }
+      });
+
+      const wikiEndpoints = [
+        `https://ko.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(cleanQuery + ' 성분 의약품 영양제')}&format=json&origin=*&srlimit=4`,
+        `https://ko.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(cleanQuery)}&format=json&origin=*&srlimit=3`,
+      ];
+      const offEndpoint = `https://world.openfoodfacts.org/cgi/search.pl?search_terms=${encodeURIComponent(cleanQuery)}&search_simple=1&action=process&json=1&page_size=4`;
+
+      const fetchWithTimeout = (url, ms = 3000) => {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), ms);
+        return fetch(url, { signal: controller.signal }).finally(() => clearTimeout(timer));
+      };
+
+      const settled = await Promise.allSettled([
+        fetchWithTimeout(wikiEndpoints[0]).then((r) => r.json()),
+        fetchWithTimeout(wikiEndpoints[1]).then((r) => r.json()),
+        fetchWithTimeout(offEndpoint).then((r) => r.json()),
+      ]);
+
+      [settled[0], settled[1]].forEach((res) => {
+        if (res.status === 'fulfilled' && res.value?.query?.search) {
+          res.value.query.search.forEach((entry) => {
+            const title = entry.title;
+            const snippet = stripHtmlTags(entry.snippet);
+            if (seenTitles.has(title)) return;
+            const parsed = extractIngredientsFromText(`${title} ${snippet}`);
+            if (parsed.ingredients.length > 0) {
+              seenTitles.add(title);
+              results.push({
+                title: title,
+                category: '온라인 백과·성분 검색',
+                rawSnippet: snippet,
+                ingredients: parsed.ingredients,
+                ingredientNames: parsed.ingredientNames,
+                sourceBadge: '온라인 실시간 검색',
+              });
+            }
+          });
+        }
+      });
+
+      if (settled[2].status === 'fulfilled' && Array.isArray(settled[2].value?.products)) {
+        settled[2].value.products.forEach((prod) => {
+          const pName = prod.product_name_ko || prod.product_name || '';
+          const ingText = prod.ingredients_text_ko || prod.ingredients_text || '';
+          if (!pName || seenTitles.has(pName)) return;
+          const parsed = extractIngredientsFromText(`${pName} ${ingText}`);
+          if (parsed.ingredients.length > 0) {
+            seenTitles.add(pName);
+            results.push({
+              title: pName,
+              category: '글로벌 영양제·식품 DB',
+              rawSnippet: ingText.slice(0, 120) || parsed.ingredientNames.join(', '),
+              ingredients: parsed.ingredients,
+              ingredientNames: parsed.ingredientNames,
+              sourceBadge: '온라인 제품 DB',
+            });
+          }
+        });
+      }
+
+      if (results.length === 0) {
+        const directParsed = extractIngredientsFromText(cleanQuery);
+        results.push({
+          title: cleanQuery,
+          category: directParsed.ingredients.length > 0 ? '성분명 자동 인식' : '사용자 직접 등록',
+          rawSnippet:
+            directParsed.ingredientNames.length > 0
+              ? `감지된 성분: ${directParsed.ingredientNames.join(', ')}`
+              : '온라인 DB에 동일 상품명이 없어 제품명 그대로 기록합니다.',
+          ingredients: directParsed.ingredients,
+          ingredientNames:
+            directParsed.ingredientNames.length > 0
+              ? directParsed.ingredientNames
+              : [`${cleanQuery} (직접 입력)`],
+          sourceBadge: directParsed.ingredients.length > 0 ? '성분 키워드 추출' : '직접 등록',
+        });
+      }
+
+      return results;
+    }
+
+    let searchDebounceTimer = null;
+    function handleSearchInputDebounced(val) {
+      clearTimeout(searchDebounceTimer);
+      const trimmed = val.trim();
+      if (trimmed.length < 2) {
+        closeSearchResults();
+        return;
+      }
+      searchDebounceTimer = setTimeout(() => {
+        runOnlineSearch(trimmed, false);
+      }, 420);
+    }
+
+    async function searchAndAddProduct() {
+      const input = document.getElementById('custom-supp-input');
+      const raw = input.value.trim();
+      if (!raw) {
+        showToast('검색할 의약품 또는 영양제 제품명을 입력해 주세요.');
+        return;
+      }
+      await runOnlineSearch(raw, true);
+    }
+
+    async function runOnlineSearch(query, autoAddIfSingle) {
+      const statusBox = document.getElementById('online-search-status');
+      const statusText = document.getElementById('online-search-status-text');
+      const resultsBox = document.getElementById('online-search-results-box');
+      const resultsList = document.getElementById('online-search-results-list');
+
+      statusBox.classList.remove('hidden');
+      statusText.textContent = `'${query}'의 유효성분을 조회 중입니다...`;
+
+      try {
+        const candidates = await queryOnlineSources(query);
+        state.latestOnlineCandidates = candidates;
+        statusBox.classList.add('hidden');
+
+        if (autoAddIfSingle && candidates.length === 1) {
+          applyOnlineCandidate(0);
+          document.getElementById('custom-supp-input').value = '';
+          closeSearchResults();
+          return;
+        }
+
+        resultsBox.classList.remove('hidden');
+        resultsList.innerHTML = candidates
+          .map(
+            (cand, idx) => `
+            <button type="button" onclick="applyOnlineCandidate(${idx})" class="candidate-btn">
+              <div style="min-width:0; flex:1;">
+                <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
+                  <span style="font-weight:700; font-size:13px; color:var(--slate-900);">${escapeHtml(cand.title)}</span>
+                  <span style="font-size:10px; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--sky-50); color:var(--sky-700); border:1px solid var(--sky-200);">
+                    ${escapeHtml(cand.sourceBadge)}
+                  </span>
+                </div>
+                <div style="font-size:11px; color:var(--slate-500); margin-top:3px;">${escapeHtml(cand.rawSnippet)}</div>
+                <div class="tag-list" style="margin-top:6px;">
+                  ${cand.ingredientNames.map((n) => `<span class="ing-tag">${escapeHtml(n)}</span>`).join('')}
+                </div>
+              </div>
+              <span style="padding:6px 10px; border-radius:8px; background:var(--emerald-600); color:#fff; font-size:11px; font-weight:700; flex-shrink:0;">
+                + 선택
+              </span>
+            </button>
+          `
+          )
+          .join('');
+      } catch (e) {
+        statusBox.classList.add('hidden');
+        showToast('조회 중 일시적 오류가 발생했습니다. 다시 시도해 주세요.');
+      }
+    }
+
+    function applyOnlineCandidate(idx) {
+      const cand = state.latestOnlineCandidates[idx];
+      if (!cand) return;
+
+      if (state.currentSupps.some((s) => s.label === cand.title)) {
+        showToast(`'${cand.title}'은(는) 이미 등록되어 있습니다.`);
+        return;
+      }
+
+      state.currentSupps.push({
+        id: 'online_' + Date.now() + '_' + idx,
+        label: cand.title,
+        ingredients: cand.ingredients,
+        ingredientNames: cand.ingredientNames,
+        source: cand.sourceBadge,
+      });
+
+      document.getElementById('custom-supp-input').value = '';
+      closeSearchResults();
+      renderSelectedSupplementsBox();
+      showToast(`'${cand.title}'의 성분(${cand.ingredientNames.length}종)이 반영되었습니다.`);
+    }
+
+    function closeSearchResults() {
+      const box = document.getElementById('online-search-results-box');
+      if (box) box.classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 4. UI RENDERING & NAVIGATION
+    // =========================================================================
+    function initApp() {
+      renderConcernsGrid();
+      renderLifestyleList();
+      renderQuickSuppChips();
+      renderSelectedSupplementsBox();
+    }
+
+    function renderConcernsGrid() {
+      const container = document.getElementById('concerns-grid');
+      if (!container) return;
+      container.innerHTML = CONCERNS_DATA.map((item) => {
+        const selected = state.concerns.includes(item.id);
+        return `
+          <button type="button" onclick="toggleConcern('${item.id}')" class="concern-card ${selected ? 'selected' : ''}">
+            <span class="concern-emoji">${item.icon}</span>
+            <div class="concern-body">
+              <div class="concern-title">${item.title}</div>
+              <div class="concern-desc">${item.desc}</div>
+            </div>
+            <span class="check-circle">${selected ? '✓' : ''}</span>
+          </button>
+        `;
+      }).join('');
+
+      document.getElementById('concern-counter').textContent = `${state.concerns.length} / 3개 선택됨`;
+      document.getElementById('btn-step2-next').disabled = state.concerns.length === 0;
+    }
+
+    function renderLifestyleList() {
+      const container = document.getElementById('lifestyle-list');
+      if (!container) return;
+      container.innerHTML = LIFESTYLE_DATA.map((item) => {
+        const selected = state.lifestyles.includes(item.id);
+        return `
+          <button type="button" onclick="toggleLifestyle('${item.id}')" class="lifestyle-card ${selected ? 'selected' : ''}">
+            <span class="check-square">${selected ? '✓' : ''}</span>
+            <div>
+              <div style="font-weight:600; font-size:13.5px; color:var(--slate-900);">${item.title}</div>
+              <span class="lifestyle-badge ${item.id === 'blood_meds' ? 'danger' : ''}">${item.badge}</span>
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderQuickSuppChips() {
+      const container = document.getElementById('quick-supp-chips');
+      if (!container) return;
+      container.innerHTML = COMMON_SUPPLEMENTS.map((supp) => {
+        const isSelected = state.currentSupps.some((s) => s.id === supp.id);
+        return `
+          <button type="button" onclick="toggleQuickSupplement('${supp.id}')" class="chip-btn ${isSelected ? 'selected' : ''}">
+            <span>${isSelected ? '✓' : '+'}</span>
+            <span>${supp.label}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderSelectedSupplementsBox() {
+      const countEl = document.getElementById('selected-supp-count');
+      const tagsContainer = document.getElementById('selected-supp-tags');
+      const decodedBox = document.getElementById('decoded-ingredients-box');
+      const decodedList = document.getElementById('decoded-ingredients-list');
+      if (!countEl || !tagsContainer) return;
+
+      countEl.textContent = state.currentSupps.length;
+
+      if (state.currentSupps.length === 0) {
+        tagsContainer.innerHTML = `<span style="font-size:12px; color:var(--slate-400);">복용 중인 제품이 없다면 아래 '맞춤 성분 분석 결과 보기'를 바로 눌러주세요.</span>`;
+        decodedBox.classList.add('hidden');
+        return;
+      }
+
+      tagsContainer.innerHTML = state.currentSupps
+        .map(
+          (supp, idx) => `
+          <div class="selected-item-row">
+            <div style="min-width:0;">
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
+                <span style="font-size:12.5px; font-weight:700; color:var(--slate-900);">${escapeHtml(supp.label)}</span>
+                ${supp.source ? `<span style="font-size:10px; font-weight:600; padding:2px 6px; border-radius:4px; background:var(--slate-100); color:var(--slate-500);">${escapeHtml(supp.source)}</span>` : ''}
+              </div>
+              <div style="font-size:11px; color:var(--emerald-700); margin-top:2px;">
+                추출 성분: ${escapeHtml(supp.ingredientNames.join(', '))}
+              </div>
+            </div>
+            <button type="button" onclick="removeCurrentSupplement(${idx})" style="color:var(--slate-400); font-weight:700; font-size:16px; padding:2px 6px;">×</button>
+          </div>
+        `
+        )
+        .join('');
+
+      const allIngredientNames = new Set();
+      state.currentSupps.forEach((s) => s.ingredientNames.forEach((n) => allIngredientNames.add(n)));
+
+      if (allIngredientNames.size > 0) {
+        decodedBox.classList.remove('hidden');
+        decodedList.innerHTML = Array.from(allIngredientNames)
+          .map((name) => `<span class="ing-tag">${escapeHtml(name)}</span>`)
+          .join('');
+      } else {
+        decodedBox.classList.add('hidden');
+      }
+    }
+
+    function startQuiz() { goToStep(1); }
+
+    function goToStep(stepNum) {
+      state.step = stepNum;
+      const screens = ['screen-intro', 'screen-step-1', 'screen-step-2', 'screen-step-3', 'screen-step-4', 'screen-results'];
+      screens.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
+      });
+
+      const headerIndicator = document.getElementById('header-step-indicator');
+      const progressContainer = document.getElementById('progress-container');
+      const progressBar = document.getElementById('progress-bar');
+
+      if (stepNum === 0) {
+        document.getElementById('screen-intro').classList.remove('hidden');
+        headerIndicator.classList.add('hidden');
+        progressContainer.classList.add('hidden');
+      } else if (stepNum >= 1 && stepNum <= 4) {
+        document.getElementById(`screen-step-${stepNum}`).classList.remove('hidden');
+        headerIndicator.classList.remove('hidden');
+        progressContainer.classList.remove('hidden');
+        document.getElementById('header-step-num').textContent = stepNum;
+        progressBar.style.width = `${stepNum * 25}%`;
+      } else if (stepNum === 5) {
+        document.getElementById('screen-results').classList.remove('hidden');
+        headerIndicator.classList.add('hidden');
+        progressContainer.classList.add('hidden');
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function selectGender(gender) {
+      state.gender = gender;
+      document.querySelectorAll('.gender-btn').forEach((btn) => {
+        btn.classList.toggle('selected', btn.dataset.gender === gender);
+      });
+
+      const femaleBox = document.getElementById('female-special-box');
+      if (gender === 'female') {
+        femaleBox.classList.remove('hidden');
+      } else {
+        femaleBox.classList.add('hidden');
+        state.isPregnant = false;
+        document.getElementById('is-pregnant').checked = false;
+      }
+      validateStep1();
+    }
+
+    function togglePregnant(checked) { state.isPregnant = checked; }
+
+    function selectAge(age) {
+      state.age = age;
+      document.querySelectorAll('.age-btn').forEach((btn) => {
+        btn.classList.toggle('selected', btn.dataset.age === age);
+      });
+      validateStep1();
+    }
+
+    function validateStep1() {
+      document.getElementById('btn-step1-next').disabled = !(state.gender && state.age);
+    }
+
+    function toggleConcern(concernId) {
+      const idx = state.concerns.indexOf(concernId);
+      if (idx > -1) {
+        state.concerns.splice(idx, 1);
+      } else {
+        if (state.concerns.length >= 3) {
+          showToast('건강 고민은 최대 3개까지 선택할 수 있습니다.');
+          return;
+        }
+        state.concerns.push(concernId);
+      }
+      renderConcernsGrid();
+    }
+
+    function toggleLifestyle(lifestyleId) {
+      const idx = state.lifestyles.indexOf(lifestyleId);
+      if (idx > -1) state.lifestyles.splice(idx, 1);
+      else state.lifestyles.push(lifestyleId);
+      renderLifestyleList();
+    }
+
+    function toggleQuickSupplement(suppId) {
+      const existingIdx = state.currentSupps.findIndex((s) => s.id === suppId);
+      if (existingIdx > -1) {
+        state.currentSupps.splice(existingIdx, 1);
+      } else {
+        const found = COMMON_SUPPLEMENTS.find((s) => s.id === suppId);
+        if (found) state.currentSupps.push({ ...found });
+      }
+      renderQuickSuppChips();
+      renderSelectedSupplementsBox();
+    }
+
+    function removeCurrentSupplement(index) {
+      state.currentSupps.splice(index, 1);
+      renderQuickSuppChips();
+      renderSelectedSupplementsBox();
+    }
+
+    function clearCurrentSupplements() {
+      state.currentSupps = [];
+      renderQuickSuppChips();
+      renderSelectedSupplementsBox();
+    }
+
+    function resetApp() {
+      state.step = 0;
+      state.gender = null;
+      state.isPregnant = false;
+      state.age = null;
+      state.concerns = [];
+      state.lifestyles = [];
+      state.currentSupps = [];
+      state.lastResults = null;
+
+      document.querySelectorAll('.gender-btn').forEach((b) => b.classList.remove('selected'));
+      document.querySelectorAll('.age-btn').forEach((b) => b.classList.remove('selected'));
+      document.getElementById('female-special-box').classList.add('hidden');
+      document.getElementById('is-pregnant').checked = false;
+      document.getElementById('btn-step1-next').disabled = true;
+
+      renderConcernsGrid();
+      renderLifestyleList();
+      renderQuickSuppChips();
+      renderSelectedSupplementsBox();
+      goToStep(0);
+    }
+
+    // =========================================================================
+    // 5. SCORING & RECOMMENDATION ENGINE
+    // =========================================================================
+    function generateResults() {
+      const presentIngredients = new Set();
+      const ingredientCounts = {};
+      state.currentSupps.forEach((supp) => {
+        supp.ingredients.forEach((ing) => {
+          presentIngredients.add(ing);
+          ingredientCounts[ing] = (ingredientCounts[ing] || 0) + 1;
+        });
+      });
+
+      const scored = RECOMMENDATION_CATALOG.map((item) => {
+        let score = 0;
+        const reasons = [];
+
+        if (state.isPregnant && !item.pregnancySafe) {
+          return { ...item, score: -999, excludedReason: '임신·수유 중 안전성을 위해 제외됨' };
+        }
+
+        const overlapped = item.excludeIfPresent.filter((ing) => presentIngredients.has(ing));
+        if (overlapped.length > 0) {
+          return { ...item, score: -500, excludedReason: '현재 복용 중인 제품과 핵심 성분 중복으로 제외됨' };
+        }
+
+        if (state.concerns.includes('focus_study')) {
+          if (item.id === 'rec_otc_brain') { score += 48; reasons.push('두뇌·신경 피로 회복 1순위 약국 전용 포뮬러'); }
+          if (item.id === 'rec_hff_focus_theanine') { score += 42; reasons.push('긴장 완화(테아닌) 및 인지력·기억력(PS) 집중 케어'); }
+          if (item.id === 'rec_hff_omega3') { score += 24; reasons.push('뇌세포 구성 성분(DHA) 보충'); }
+        }
+        if (state.concerns.includes('fatigue')) {
+          if (item.id === 'rec_otc_vitb') { score += 48; reasons.push('만성 피로·기력 저하 1순위 활성비타민'); }
+          if (item.id === 'rec_hff_arginine') { score += 32; reasons.push('즉각적인 활력 및 혈류 순환 보조'); }
+          if (item.id === 'rec_hff_coq10') { score += 22; reasons.push('세포 에너지(ATP) 생성 지원'); }
+        }
+        if (state.concerns.includes('eye')) {
+          if (item.id === 'rec_hff_lutein') { score += 45; reasons.push('황반색소 보호 및 눈 피로 조절력 개선'); }
+          if (item.id === 'rec_hff_omega3') { score += 30; reasons.push('건조한 눈의 망막 지질층 보충'); }
+        }
+        if (state.concerns.includes('gut')) {
+          if (item.id === 'rec_hff_probiotics') { score += 45; reasons.push('장내 유익균 균형 및 배변 활동 개선'); }
+          if (item.id === 'rec_otc_udca') { score += 38; reasons.push('담즙 분비 촉진을 통한 지방 소화불량 개선'); }
+        }
+        if (state.concerns.includes('muscle_sleep')) {
+          if (item.id === 'rec_hff_magnesium') { score += 48; reasons.push('근육 경련(눈떨림) 완화 및 신경·수면 안정'); }
+          if (item.id === 'rec_otc_vitb') { score += 24; reasons.push('신경 피로 회복 보조'); }
+        }
+        if (state.concerns.includes('liver')) {
+          if (item.id === 'rec_otc_udca') { score += 50; reasons.push('음주·간 대사 부담 완화를 위한 약국 전용 UDCA'); }
+          if (item.id === 'rec_hff_arginine') { score += 22; reasons.push('암모니아 해독 및 숙취 대사 보조'); }
+        }
+        if (state.concerns.includes('vascular')) {
+          if (item.id === 'rec_hff_omega3') { score += 48; reasons.push('혈중 중성지방 및 혈행 개선 핵심 성분'); }
+          if (item.id === 'rec_hff_coq10') { score += 36; reasons.push('혈압 관리 및 혈관 항산화 보호'); }
+        }
+        if (state.concerns.includes('joint_bone')) {
+          if (item.id === 'rec_otc_joint') { score += 46; reasons.push('연골·관절 통증 케어 약국 전용 콘드로이틴 복합제'); }
+          if (item.id === 'rec_hff_calmagd') { score += 40; reasons.push('골밀도 유지를 위한 칼슘·마그네슘·비타민D·K2'); }
+        }
+        if (state.concerns.includes('skin_hair')) {
+          if (item.id === 'rec_hff_skin_biotin') { score += 48; reasons.push('피부 탄력 및 모발·손톱 케어 집중 포뮬러'); }
+        }
+        if (state.concerns.includes('immunity')) {
+          if (item.id === 'rec_hff_zinc_propolis') { score += 44; reasons.push('면역세포 분열(아연) 및 구강 항산화(프로폴리스)'); }
+          if (item.id === 'rec_hff_vitd_k2') { score += 36; reasons.push('면역 조절 호르몬 역할을 하는 비타민D3 보충'); }
+        }
+
+        if (state.age === '10s_student') {
+          if (item.id === 'rec_otc_brain') { score += 36; reasons.push('10대 후반 수험생의 장시간 학습 피로 및 집중력 지원'); }
+          if (item.id === 'rec_otc_vitb') { score += 26; reasons.push('고카페인 음료 대신 에너지 대사를 돕는 활성비타민B1'); }
+          if (item.id === 'rec_hff_vitd_k2') { score += 22; reasons.push('실내 교실·독서실 생활로 부족해지기 쉬운 비타민D3 보충'); }
+          if (item.id === 'rec_hff_lutein') { score += 18; reasons.push('장시간 교재·태블릿 학습으로 인한 안구 피로 케어'); }
+        }
+
+        if (state.gender === 'female') {
+          if (state.isPregnant && item.id === 'rec_otc_iron') {
+            score += 65; reasons.push('임신 준비·임신·수유기 최우선 필수 영양소(철분·활성엽산)');
+          } else if ((state.age === '10s_student' || state.age === '20s' || state.age === '30s') && item.id === 'rec_otc_iron') {
+            score += 24; reasons.push('10대 후반~30대 여성의 생리 주기 철분 손실 보충');
+          }
+          if ((state.age === '50s' || state.age === '60s') && item.id === 'rec_hff_calmagd') {
+            score += 32; reasons.push('50대 이후 여성의 급격한 골밀도 저하 예방');
+          }
+        } else if (state.gender === 'male') {
+          if ((state.age === '30s' || state.age === '40s') && item.id === 'rec_otc_udca') {
+            score += 20; reasons.push('30·40대 남성의 잦은 회식 및 간·피로 누적 케어');
+          }
+          if ((state.age === '40s' || state.age === '50s' || state.age === '60s') && item.id === 'rec_hff_coq10') {
+            score += 20; reasons.push('40대 이후 감소하는 체내 코엔자임Q10 보충');
+          }
+        }
+
+        if ((state.age === '50s' || state.age === '60s') && item.id === 'rec_otc_joint') {
+          score += 24; reasons.push('중장년층 관절 연골 마모 및 신경통 예방');
+        }
+
+        if (state.lifestyles.includes('indoor') && item.id === 'rec_hff_vitd_k2') {
+          score += 34; reasons.push('실내 생활 위주로 인한 햇빛 비타민D 합성 부족 보완');
+        }
+        if (state.lifestyles.includes('caffeine') && item.id === 'rec_hff_magnesium') {
+          score += 24; reasons.push('잦은 카페인 섭취로 소변 배출이 증가한 마그네슘 보충');
+        }
+        if (state.lifestyles.includes('fatty_diet')) {
+          if (item.id === 'rec_hff_omega3') { score += 22; reasons.push('육류·기름진 식단으로 인한 중성지방·혈행 균형 관리'); }
+          if (item.id === 'rec_otc_udca') { score += 20; reasons.push('고지방 식사 후 더부룩함·담즙 소화 보조'); }
+        }
+
+        if (item.id === 'rec_otc_vitb' && score === 0) { score += 14; reasons.push('기초 에너지 대사를 돕는 약국 기본 활성비타민B군'); }
+        if (item.id === 'rec_hff_omega3' && score === 0) { score += 12; reasons.push('현대인 기초 혈행·항산화 필수 지방산'); }
+        if (item.id === 'rec_hff_probiotics' && score === 0) { score += 10; reasons.push('기초 장 건강 및 면역 밸런스 관리'); }
+
+        let cautionNote = null;
+        if (state.lifestyles.includes('blood_meds')) {
+          if (item.id === 'rec_hff_omega3') {
+            score -= 12;
+            cautionNote = '항혈전제(아스피린 등) 복용 시 출혈 지연 가능성이 있으므로 주치의·약사 확인 후 복용하세요.';
+          }
+          if (item.id === 'rec_hff_coq10') {
+            cautionNote = '혈압약 복용 시 혈압 강하 효과가 겹칠 수 있으니 복용 초기 혈압 변화를 확인하세요.';
+          }
+        }
+
+        if (state.lifestyles.includes('weak_stomach')) {
+          if (item.id === 'rec_otc_vitb' || item.id === 'rec_otc_brain' || item.id === 'rec_hff_zinc_propolis') {
+            cautionNote = (cautionNote ? cautionNote + ' ' : '') + '위장이 예민하므로 반드시 식사 직후 충분한 물과 함께 복용하세요.';
+          }
+        }
+
+        return { ...item, score, customReasons: reasons, cautionNote };
+      });
+
+      const eligible = scored.filter((item) => item.score > -100).sort((a, b) => b.score - a.score);
+      const usedIngredients = new Set(presentIngredients);
+
+      const strongPicks = [];
+      const otcCandidates = eligible.filter((item) => item.type === 'OTC' && item.score > 10);
+
+      for (const cand of otcCandidates) {
+        if (strongPicks.length >= 2) break;
+        if (!cand.coreIngredients.some((ing) => usedIngredients.has(ing))) {
+          strongPicks.push({ ...cand, tier: 'strong' });
+          cand.coreIngredients.forEach((ing) => usedIngredients.add(ing));
+        }
+      }
+
+      if (strongPicks.length === 0) {
+        const topFallback = eligible.find((item) => !item.coreIngredients.some((ing) => usedIngredients.has(ing)));
+        if (topFallback) {
+          strongPicks.push({ ...topFallback, tier: 'strong' });
+          topFallback.coreIngredients.forEach((ing) => usedIngredients.add(ing));
+        }
+      }
+
+      const recommendedPicks = [];
+      const hffCandidates = eligible.filter((item) => item.type === 'HFF' && !strongPicks.some((sp) => sp.id === item.id));
+
+      for (const cand of hffCandidates) {
+        if (recommendedPicks.length >= 3) break;
+        if (!cand.coreIngredients.some((ing) => usedIngredients.has(ing))) {
+          recommendedPicks.push({ ...cand, tier: 'recommended' });
+          cand.coreIngredients.forEach((ing) => usedIngredients.add(ing));
+        }
+      }
+
+      if (recommendedPicks.length < 2) {
+        for (const cand of eligible) {
+          if (recommendedPicks.length >= 2) break;
+          if (strongPicks.some((sp) => sp.id === cand.id) || recommendedPicks.some((rp) => rp.id === cand.id)) continue;
+          if (!cand.coreIngredients.some((ing) => usedIngredients.has(ing))) {
+            recommendedPicks.push({ ...cand, tier: 'recommended' });
+            cand.coreIngredients.forEach((ing) => usedIngredients.add(ing));
+          }
+        }
+      }
+
+      const finalRecommendations = [...strongPicks, ...recommendedPicks];
+
+      const safetyAlerts = [];
+      if ((ingredientCounts['zinc'] || 0) >= 2) {
+        safetyAlerts.push({ level: 'warning', title: '아연(Zinc) 중복 섭취 주의', desc: '현재 복용 중인 제품 2개 이상에 아연이 포함되어 있습니다. 1일 상한섭취량(35mg) 초과 시 구리 흡수 저하 및 위장 장애가 발생할 수 있습니다.' });
+      }
+      if ((ingredientCounts['vit_a'] || 0) >= 2) {
+        safetyAlerts.push({ level: 'warning', title: '지용성 비타민A 중복 주의', desc: '종합비타민과 루테인 복합제 등에 비타민A가 동시에 들어있는 경우가 많습니다. 지용성 비타민은 체내 축적되므로 함량표를 확인하세요.' });
+      }
+      if ((ingredientCounts['vit_d'] || 0) >= 2) {
+        safetyAlerts.push({ level: 'info', title: '비타민D 중복 함유 안내', desc: '복용 중인 제품 간 비타민D가 겹칩니다. 총합이 4,000 IU를 넘지 않도록 조절하면 안전합니다.' });
+      }
+      if (state.lifestyles.includes('blood_meds')) {
+        safetyAlerts.push({ level: 'warning', title: '혈압약·항혈전제 병용 주의 플래그', desc: '오메가3, 은행잎추출물, 코엔자임Q10은 혈액 응고나 혈압에 영향을 줄 수 있으므로 약국 상담 시 복용 중인 처방약을 꼭 말씀해 주세요.' });
+      }
+
+      const excludedByOverlap = scored.filter((i) => i.score === -500);
+
+      state.lastResults = {
+        strongPicks,
+        recommendedPicks,
+        finalRecommendations,
+        safetyAlerts,
+        excludedByOverlap,
+        presentIngredients: Array.from(presentIngredients),
+      };
+
+      renderResultsScreen();
+      goToStep(5);
+    }
+
+    function renderResultsScreen() {
+      const { strongPicks, recommendedPicks, finalRecommendations, safetyAlerts, excludedByOverlap } = state.lastResults;
+
+      const genderText = state.gender === 'female' ? (state.isPregnant ? '여성 (임신·수유기)' : '여성') : '남성';
+      document.getElementById('result-profile-badge').textContent = `${AGE_LABELS[state.age]} · ${genderText}`;
+
+      const alertsContainer = document.getElementById('safety-alerts-container');
+      if (safetyAlerts.length > 0) {
+        alertsContainer.classList.remove('hidden');
+        alertsContainer.innerHTML = safetyAlerts
+          .map(
+            (alert) => `
+            <div class="alert-card ${alert.level === 'warning' ? 'alert-warning' : 'alert-info'}">
+              <span>${alert.level === 'warning' ? '⚠️' : '💡'}</span>
+              <div>
+                <div style="font-weight:700; font-size:13px;">${alert.title}</div>
+                <div style="font-size:12px; margin-top:2px; line-height:1.5;">${alert.desc}</div>
+              </div>
+            </div>
+          `
+          )
+          .join('');
+      } else {
+        alertsContainer.classList.add('hidden');
+      }
+
+      const auditContent = document.getElementById('dedup-audit-content');
+      if (state.currentSupps.length === 0) {
+        auditContent.innerHTML = `<p>현재 복용 중인 영양제가 없어 중복 성분 제한 없이 증상·연령별 최적 성분으로 구성했습니다.</p>`;
+      } else {
+        const currentNames = state.currentSupps.map((s) => `<strong>[${escapeHtml(s.label)}]</strong>`).join(', ');
+        const excludedNames = excludedByOverlap.length > 0 ? excludedByOverlap.map((e) => e.name.split('(')[0].trim()).join(', ') : '없음';
+        auditContent.innerHTML = `
+          <p>• 기복용 제품: ${currentNames}</p>
+          <p>• 성분 중복으로 자동 제외된 추천 후보: <strong style="color:var(--slate-800);">${excludedNames}</strong></p>
+        `;
+      }
+
+      const strongListEl = document.getElementById('summary-strong-list');
+      if (strongPicks.length > 0) {
+        strongListEl.innerHTML = strongPicks
+          .map(
+            (item, idx) => `
+            <li class="summary-item strong-bg">
+              <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:6px;">
+                <span style="font-weight:700; color:var(--slate-900);">${idx + 1}. ${escapeHtml(item.name)}</span>
+                <span style="font-size:10px; font-weight:700; padding:2px 6px; border-radius:4px; background:var(--sky-100); color:var(--sky-800); flex-shrink:0;">
+                  ${item.type === 'OTC' ? '일반의약품' : '우선추천'}
+                </span>
+              </div>
+              <div style="font-size:11px; color:var(--slate-600); margin-top:4px;">핵심 역할: ${escapeHtml(item.shortSummary)} · ${escapeHtml(item.timingLabel)}</div>
+            </li>
+          `
+          )
+          .join('');
+      } else {
+        strongListEl.innerHTML = `<li style="color:var(--slate-500); font-size:12px;">추가 일반의약품 추천 항목이 없습니다.</li>`;
+      }
+
+      const recSummaryListEl = document.getElementById('summary-recommended-list');
+      if (recommendedPicks.length > 0) {
+        recSummaryListEl.innerHTML = recommendedPicks
+          .map(
+            (item, idx) => `
+            <li class="summary-item rec-bg">
+              <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:6px;">
+                <span style="font-weight:700; color:var(--slate-900);">${idx + 1}. ${escapeHtml(item.name)}</span>
+                <span style="font-size:10px; font-weight:700; padding:2px 6px; border-radius:4px; background:var(--emerald-100); color:var(--emerald-800); flex-shrink:0;">
+                  ${item.type === 'OTC' ? '일반의약품' : '건기식'}
+                </span>
+              </div>
+              <div style="font-size:11px; color:var(--slate-600); margin-top:4px;">핵심 역할: ${escapeHtml(item.shortSummary)} · ${escapeHtml(item.timingLabel)}</div>
+            </li>
+          `
+          )
+          .join('');
+      } else {
+        recSummaryListEl.innerHTML = `<li style="color:var(--slate-500); font-size:12px;">추가 권장 건강기능식품 항목이 없습니다.</li>`;
+      }
+
+      const recList = document.getElementById('recommendations-list');
+      recList.innerHTML = finalRecommendations
+        .map((rec, index) => {
+          const isOTC = rec.type === 'OTC';
+          const isStrong = rec.tier === 'strong';
+          const customReasonText = rec.customReasons && rec.customReasons.length > 0 ? rec.customReasons.join(' · ') : '연령 및 생활습관 균형 보완';
+
+          return `
+            <div class="rec-detail-card">
+              <div class="rec-card-top">
+                <div class="badge-group">
+                  <span class="rank-num">${index + 1}</span>
+                  <span class="tier-badge ${isStrong ? 'tier-strong' : 'tier-rec'}">
+                    ${isStrong ? '★ 강력추천 조합' : '✓ 권장 추천조합'}
+                  </span>
+                  <span class="type-badge ${isOTC ? 'type-otc' : 'type-hff'}">${rec.typeLabel}</span>
+                </div>
+                <span class="nodup-badge">✓ 중복 성분 없음</span>
+              </div>
+
+              <h4 style="font-size:17px; font-weight:800; color:var(--slate-900); margin-bottom:4px;">${rec.name}</h4>
+              <div style="font-size:12px; font-weight:600; color:var(--slate-500);">권장 스펙: ${rec.spec}</div>
+
+              <div class="rec-reason-box">
+                <div style="font-size:12px; font-weight:700; color:var(--emerald-800); margin-bottom:4px;">
+                  ✓ 매칭 근거: ${customReasonText}
+                </div>
+                <p style="font-size:12px; color:var(--slate-600); line-height:1.6;">${rec.reasonTemplate}</p>
+              </div>
+
+              ${rec.cautionNote ? `<div class="rec-caution-box">💡 복용 팁: ${rec.cautionNote}</div>` : ''}
+
+              <div class="rec-timing-row">
+                <span style="color:var(--slate-500); font-weight:600;">최적 복용 타이밍</span>
+                <span class="timing-pill">⏰ ${rec.timingLabel}</span>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+
+      renderDailySchedule(finalRecommendations);
+    }
+
+    function renderDailySchedule(recommendations) {
+      const slots = {
+        morning_empty: { title: '아침 기상 직후 (공복)', icon: '🌅', items: [] },
+        morning_after: { title: '아침 식후', icon: '☀️', items: [] },
+        lunch_after: { title: '점심 식후', icon: '🌤️', items: [] },
+        dinner_after: { title: '저녁 식후', icon: '🌆', items: [] },
+        before_bed: { title: '취침 1시간 전', icon: '🌙', items: [] },
+      };
+
+      state.currentSupps.forEach((supp) => {
+        const ings = supp.ingredients;
+        if (ings.includes('probiotics') || ings.includes('iron') || ings.includes('arginine')) {
+          slots.morning_empty.items.push({ name: supp.label, isNew: false });
+        } else if (ings.includes('vit_b_complex') || ings.includes('vit_b1_active') || ings.includes('lutein') || ings.includes('brain_focus')) {
+          slots.morning_after.items.push({ name: supp.label, isNew: false });
+        } else if (ings.includes('omega3') || ings.includes('calcium')) {
+          slots.dinner_after.items.push({ name: supp.label, isNew: false });
+        } else if (ings.includes('magnesium')) {
+          slots.before_bed.items.push({ name: supp.label, isNew: false });
+        } else {
+          slots.lunch_after.items.push({ name: supp.label, isNew: false });
+        }
+      });
+
+      recommendations.forEach((rec) => {
+        const shortName = rec.name.split('(')[0].trim();
+        if (slots[rec.timing]) slots[rec.timing].items.push({ name: shortName, isNew: true });
+      });
+
+      const scheduleGrid = document.getElementById('schedule-grid');
+      const activeSlots = Object.values(slots).filter((s) => s.items.length > 0);
+
+      scheduleGrid.innerHTML = activeSlots
+        .map(
+          (slot) => `
+          <div class="schedule-slot">
+            <div class="slot-title">${slot.icon} ${slot.title}</div>
+            <div>
+              ${slot.items
+                .map(
+                  (it) => `
+                  <div class="slot-item">
+                    <span style="font-weight:600; color:var(--slate-800);">${escapeHtml(it.name)}</span>
+                    <span style="font-size:10px; font-weight:700; padding:2px 6px; border-radius:4px; flex-shrink:0; ${
+                      it.isNew ? 'background:var(--emerald-100); color:var(--emerald-800);' : 'background:var(--slate-100); color:var(--slate-500);'
+                    }">
+                      ${it.isNew ? '신규 추천' : '기존 복용'}
+                    </span>
+                  </div>
+                `
+                )
+                .join('')}
+            </div>
+          </div>
+        `
+        )
+        .join('');
+    }
+
+    // =========================================================================
+    // 6. UTILITIES
+    // =========================================================================
+    function copyResultSummary() {
+      if (!state.lastResults) return;
+      const genderText = state.gender === 'female' ? (state.isPregnant ? '여성(임신·수유기)' : '여성') : '남성';
+
+      const lines = [
+        '[맞춤형 영양제·일반의약품 성분 매칭 요약]',
+        '제작·검수: Son K.H. (Pharmacist)',
+        `• 프로필: ${AGE_LABELS[state.age]} / ${genderText}`,
+        `• 기존 복용 제품: ${state.currentSupps.length > 0 ? state.currentSupps.map((s) => s.label).join(', ') : '없음'}`,
+        '',
+        '[★ 강력추천 조합]',
+        ...state.lastResults.strongPicks.map((r, i) => `${i + 1}. [${r.typeLabel}] ${r.name}\n   - 권장스펙: ${r.spec}\n   - 복용시간: ${r.timingLabel}`),
+        '',
+        '[✓ 권장 추천조합]',
+        ...state.lastResults.recommendedPicks.map((r, i) => `${i + 1}. [${r.typeLabel}] ${r.name}\n   - 권장스펙: ${r.spec}\n   - 복용시간: ${r.timingLabel}`),
+      ];
+
+      const text = lines.join('\n');
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('약국 상담용 결과 요약이 클립보드에 복사되었습니다!');
+      } catch (err) {
+        showToast('복사에 실패했습니다. 화면을 캡처해 주세요.');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      const msgEl = document.getElementById('toast-message');
+      msgEl.textContent = msg;
+      box.classList.add('show');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.remove('show');
+      }, 2600);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+  </script>
+</body>
+</html>
